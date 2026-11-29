@@ -5,85 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:10:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:37:58 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/11] Beneath the Skin</title>
-      <link>https://www.themoviedb.org/movie/1821166</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1821166|2026-11-28|digital</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/11] Disney Adventure: Charting a New Course</title>
-      <link>https://www.themoviedb.org/movie/1810889</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1810889|2026-11-28|digital</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 28/11] my hamster video</title>
-      <link>https://www.themoviedb.org/movie/1833997</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1833997|2026-11-28|cinema</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/11] Samsara</title>
-      <link>https://www.themoviedb.org/movie/1851570</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1851570|2026-11-28|digital</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/11] The Muralists</title>
-      <link>https://www.themoviedb.org/movie/1850065</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1850065|2026-11-28|digital</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/11] The Roots of Atavia</title>
-      <link>https://www.themoviedb.org/movie/1826740</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1826740|2026-11-28|digital</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/11] WWE Survivor Series: WarGames 2026</title>
-      <link>https://www.themoviedb.org/movie/1741419</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1741419|2026-11-28|digital</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Peacock · 28/11] Bayou Classic Season 2026</title>
-      <link>https://www.tvmaze.com/shows/72855/bayou-classic</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/72855/bayou-classic|2026-11-28|Peacock</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Peacock · 28/11] Macy's Thanksgiving Day Parade Season 2026</title>
-      <link>https://www.tvmaze.com/shows/22447/macys-thanksgiving-day-parade</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/22447/macys-thanksgiving-day-parade|2026-11-28|Peacock</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 28/11] Salish's 12 Games of Christmas Season 1</title>
-      <link>https://www.tvmaze.com/shows/95533/salishs-12-games-of-christmas</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/95533/salishs-12-games-of-christmas|2026-11-28|Netflix</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Смотрим · 28/11] Арсеньев Season 1</title>
-      <link>https://www.tvmaze.com/shows/93640/arsenev</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/93640/arsenev|2026-11-28|Смотрим</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 29/11] Holiday Ever After: A Disney World Wish Come True</title>
       <link>https://www.themoviedb.org/movie/1594516</link>
@@ -130,6 +53,13 @@
       <title>&gt;&gt; [Movie · cinema · 30/11] Andrew Lloyd Webber's Starlight Express: Live On-Stage</title>
       <link>https://www.themoviedb.org/movie/1748001</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1748001|2026-11-30|cinema</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 30/11] Evergreen and Ever After</title>
+      <link>https://www.themoviedb.org/movie/1841154</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1841154|2026-11-30|digital</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -456,6 +386,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 2/12] Marcos: Another World Is Possible</title>
+      <link>https://www.themoviedb.org/movie/1841173</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1841173|2026-12-02|digital</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 2/12] Perfectly Imperfect</title>
       <link>https://www.themoviedb.org/movie/1337055</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1337055|2026-12-02|digital</guid>
@@ -578,6 +515,13 @@
       <title>&gt;&gt; [Movie · digital · 3/12] Secrets</title>
       <link>https://www.themoviedb.org/movie/1616675</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1616675|2026-12-03|digital</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 3/12] Strike Gold</title>
+      <link>https://www.themoviedb.org/movie/1851847</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1851847|2026-12-03|digital</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -943,6 +887,97 @@
       <link>https://www.tvmaze.com/shows/53882/the-devils-hour</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/53882/the-devils-hour|2026-12-04|Prime Video</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/12] Anchorless</title>
+      <link>https://www.themoviedb.org/movie/1418397</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1418397|2026-12-05|digital</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/12] Bare</title>
+      <link>https://www.themoviedb.org/movie/1707945</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1707945|2026-12-05|digital</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/12] Behind You</title>
+      <link>https://www.themoviedb.org/movie/1711365</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1711365|2026-12-05|digital</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] Castration Movie ⅗ Year of the Hyaena</title>
+      <link>https://www.themoviedb.org/movie/1528721</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1528721|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] Daughters of the Late Colonel</title>
+      <link>https://www.themoviedb.org/movie/1660299</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1660299|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] Get Lost</title>
+      <link>https://www.themoviedb.org/movie/1732807</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1732807|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] Jet Lag: The Game - Hide + Seek Italy</title>
+      <link>https://www.themoviedb.org/movie/1848085</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1848085|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] my hamster video</title>
+      <link>https://www.themoviedb.org/movie/1833997</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1833997|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] Precipice</title>
+      <link>https://www.themoviedb.org/movie/1587392</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1587392|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/12] Rainbow Dash Presents: The Big Little Pony Hippo Film</title>
+      <link>https://www.themoviedb.org/movie/1755859</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1755859|2026-12-05|digital</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/12] Seldom Seen</title>
+      <link>https://www.themoviedb.org/movie/1828723</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1828723|2026-12-05|cinema</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Weverse · 5/12] Asia Artist Awards Season 2026</title>
+      <link>https://www.tvmaze.com/shows/59448/asia-artist-awards</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/59448/asia-artist-awards|2026-12-05|Weverse</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 5/12] CBeebies Panto Season 2026</title>
+      <link>https://www.tvmaze.com/shows/23019/cbeebies-panto</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/23019/cbeebies-panto|2026-12-05|BBC iPlayer</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
