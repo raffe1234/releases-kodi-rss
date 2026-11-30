@@ -5,71 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:20:21 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 29/11] Amorosa Avoidant</title>
-      <link>https://www.themoviedb.org/movie/1852322</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1852322|2026-11-29|cinema</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/11] Holiday Ever After: A Disney World Wish Come True</title>
-      <link>https://www.themoviedb.org/movie/1594516</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1594516|2026-11-29|digital</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/11] Kosmic Kidnap</title>
-      <link>https://www.themoviedb.org/movie/1839252</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1839252|2026-11-29|digital</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/11] la maison de pain d'épice</title>
-      <link>https://www.themoviedb.org/movie/1852517</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1852517|2026-11-29|digital</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/11] Mermaids</title>
-      <link>https://www.themoviedb.org/movie/1803297</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1803297|2026-11-29|digital</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/11] SHOUT!</title>
-      <link>https://www.themoviedb.org/movie/1839698</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1839698|2026-11-29|digital</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · ABC iview · 29/11] Choir of Hard Knocks Season 2</title>
-      <link>https://www.tvmaze.com/shows/95806/choir-of-hard-knocks</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/95806/choir-of-hard-knocks|2026-11-29|ABC iview</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · PBS Passport · 29/11] Miss Scarlet Season 7</title>
-      <link>https://www.tvmaze.com/shows/41532/miss-scarlet</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/41532/miss-scarlet|2026-11-29|PBS Passport</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 29/11] The Melody of Love Season 1</title>
-      <link>https://www.tvmaze.com/shows/80199/the-melody-of-love</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/80199/the-melody-of-love|2026-11-29|Tencent QQ</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 30/11] Andrew Lloyd Webber's Starlight Express: Live On-Stage</title>
       <link>https://www.themoviedb.org/movie/1748001</link>
@@ -456,13 +393,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] World War II: Behind Enemy Lines</title>
-      <link>https://www.themoviedb.org/movie/1823503</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1823503|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [TV series · Apple TV · 2/12] Bad Monkey Season 2</title>
       <link>https://www.tvmaze.com/shows/56778/bad-monkey</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/56778/bad-monkey|2026-12-02|Apple TV</guid>
@@ -676,6 +606,13 @@
       <title>&gt;&gt; [Movie · digital · 4/12] Eternal Escape</title>
       <link>https://www.themoviedb.org/movie/1828498</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1828498|2026-12-04|digital</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 4/12] Eternal Return</title>
+      <link>https://www.themoviedb.org/movie/1125822</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1125822|2026-12-04|cinema</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -992,6 +929,41 @@
       <link>https://www.tvmaze.com/shows/23019/cbeebies-panto</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/23019/cbeebies-panto|2026-12-05|BBC iPlayer</guid>
       <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 6/12] Iron Lung</title>
+      <link>https://www.themoviedb.org/movie/1116201</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1116201|2026-12-06|disc</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 6/12] One with the Blood</title>
+      <link>https://www.themoviedb.org/movie/1839699</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1839699|2026-12-06|disc</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 6/12] The Magnificent Raiders of Dimension War One</title>
+      <link>https://www.themoviedb.org/movie/797716</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/797716|2026-12-06|cinema</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · NTV · 6/12] Hide &amp; Seek Season 2</title>
+      <link>https://www.tvmaze.com/shows/94854/hide-seek</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/94854/hide-seek|2026-12-06|NTV</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 6/12] Strike Season 7</title>
+      <link>https://www.tvmaze.com/shows/22390/strike</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/22390/strike|2026-12-06|BBC iPlayer</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
