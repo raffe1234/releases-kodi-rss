@@ -5,113 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:27:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:02:13 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 2/12] A Dot in the Ocean</title>
-      <link>https://www.themoviedb.org/movie/1823780</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1823780|2026-12-02|cinema</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 2/12] A Fox Under a Pink Moon</title>
-      <link>https://www.themoviedb.org/movie/951018</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/951018|2026-12-02|cinema</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 2/12] Castration Movie ⅗ Year of the Hyaena</title>
-      <link>https://www.themoviedb.org/movie/1528721</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1528721|2026-12-02|cinema</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] In a Holidaze</title>
-      <link>https://www.themoviedb.org/movie/1588626</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1588626|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] LA BOLA NEGRA</title>
-      <link>https://www.themoviedb.org/movie/1422041</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1422041|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] Marcos: Another World Is Possible</title>
-      <link>https://www.themoviedb.org/movie/1841173</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1841173|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] Perfectly Imperfect</title>
-      <link>https://www.themoviedb.org/movie/1337055</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1337055|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] The Man with the Bag</title>
-      <link>https://www.themoviedb.org/movie/1137888</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1137888|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] THE ORIGIN OF ULTRAMAN</title>
-      <link>https://www.themoviedb.org/movie/1677118</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1677118|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] Ultraman the Movie</title>
-      <link>https://www.themoviedb.org/movie/418029</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/418029|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 2/12] Ultraman: An Akio Jissoji Film</title>
-      <link>https://www.themoviedb.org/movie/319295</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/319295|2026-12-02|digital</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Apple TV · 2/12] Bad Monkey Season 2</title>
-      <link>https://www.tvmaze.com/shows/56778/bad-monkey</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/56778/bad-monkey|2026-12-02|Apple TV</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Peacock · 2/12] Christmas in Rockefeller Center Season 2026</title>
-      <link>https://www.tvmaze.com/shows/9363/christmas-in-rockefeller-center</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/9363/christmas-in-rockefeller-center|2026-12-02|Peacock</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 2/12] Il Capo Perfetto Season 1</title>
-      <link>https://www.tvmaze.com/shows/81100/il-capo-perfetto</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/81100/il-capo-perfetto|2026-12-02|Netflix</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 2/12] World War II: Behind Enemy Lines Season 1</title>
-      <link>https://www.tvmaze.com/shows/96176/world-war-ii-behind-enemy-lines</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96176/world-war-ii-behind-enemy-lines|2026-12-02|Netflix</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 3/12] Bridged</title>
       <link>https://www.themoviedb.org/movie/1748253</link>
@@ -141,9 +36,9 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 3/12] Jão: Tales from the Void</title>
-      <link>https://www.themoviedb.org/movie/1780359</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1780359|2026-12-03|digital</guid>
+      <title>&gt;&gt; [Movie · digital · 3/12] If I Go Will They Miss Me</title>
+      <link>https://www.themoviedb.org/movie/1596248</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1596248|2026-12-03|digital</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -193,6 +88,13 @@
       <title>&gt;&gt; [Movie · digital · 3/12] The Christmas Ornament Library</title>
       <link>https://www.themoviedb.org/movie/1768108</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1768108|2026-12-03|digital</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 3/12] You're Fine</title>
+      <link>https://www.themoviedb.org/movie/1857584</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1857584|2026-12-03|digital</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -400,6 +302,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 4/12] Jack of No Trades</title>
+      <link>https://www.themoviedb.org/movie/1857702</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1857702|2026-12-04|digital</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 4/12] Jane Elliott Against the World</title>
       <link>https://www.themoviedb.org/movie/1596312</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1596312|2026-12-04|cinema</guid>
@@ -445,6 +354,13 @@
       <title>&gt;&gt; [Movie · cinema · 4/12] Ray Gunn</title>
       <link>https://www.themoviedb.org/movie/940009</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/940009|2026-12-04|cinema</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 4/12] Recursion</title>
+      <link>https://www.themoviedb.org/movie/1854935</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1854935|2026-12-04|cinema</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -561,6 +477,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Youku · 4/12] Clandestine Mission Season 1</title>
+      <link>https://www.tvmaze.com/shows/87327/clandestine-mission</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/87327/clandestine-mission|2026-12-04|Youku</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Disney+ · 4/12] Diary of a Wimpy Kid Season 2026</title>
       <link>https://www.tvmaze.com/shows/71089/diary-of-a-wimpy-kid</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/71089/diary-of-a-wimpy-kid|2026-12-04|Disney+</guid>
@@ -575,6 +498,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Netflix · 4/12] Love Is Blind: South Africa Season 1</title>
+      <link>https://www.tvmaze.com/shows/96230/love-is-blind-south-africa</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96230/love-is-blind-south-africa|2026-12-04|Netflix</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Prime Video · 4/12] Quiz from God Season 1</title>
       <link>https://www.tvmaze.com/shows/96033/quiz-from-god</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96033/quiz-from-god|2026-12-04|Prime Video</guid>
@@ -585,6 +515,13 @@
       <title>&gt;&gt; [TV series · Netflix · 4/12] Selling Sunset Season 10</title>
       <link>https://www.tvmaze.com/shows/41476/selling-sunset</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/41476/selling-sunset|2026-12-04|Netflix</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · HBO Max · 4/12] Seveso: il disastro della diossina Season 1</title>
+      <link>https://www.tvmaze.com/shows/96229/seveso-il-disastro-della-diossina</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96229/seveso-il-disastro-della-diossina|2026-12-04|HBO Max</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -743,6 +680,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 7/12] NAZA</title>
+      <link>https://www.themoviedb.org/movie/1755291</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1755291|2026-12-07|digital</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 7/12] On the Fort Day of Christmas: A Bob's Burgers Holiday Short</title>
       <link>https://www.themoviedb.org/movie/1794619</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1794619|2026-12-07|digital</guid>
@@ -802,6 +746,13 @@
       <title>&gt;&gt; [Movie · disc · 8/12] Implosion</title>
       <link>https://www.themoviedb.org/movie/1795720</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1795720|2026-12-08|disc</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 8/12] Klara and the Sun</title>
+      <link>https://www.themoviedb.org/movie/858035</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/858035|2026-12-08|digital</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -869,10 +820,59 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Disney+ · 8/12] Rock and Roll Hall of Fame Induction Ceremony Season 2026</title>
+      <link>https://www.tvmaze.com/shows/11052/rock-and-roll-hall-of-fame-induction-ceremony</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/11052/rock-and-roll-hall-of-fame-induction-ceremony|2026-12-08|Disney+</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Paramount+ · 8/12] The Elite: Army Rangers Season 1</title>
       <link>https://www.tvmaze.com/shows/95544/the-elite-army-rangers</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/95544/the-elite-army-rangers|2026-12-08|Paramount+</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 9/12] Junie's Got the Blues</title>
+      <link>https://www.themoviedb.org/movie/1852552</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1852552|2026-12-09|digital</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 9/12] Gabby's Dollhouse: Makers and Bakers Holiday Season 1</title>
+      <link>https://www.tvmaze.com/shows/94675/gabbys-dollhouse-makers-and-bakers-holiday</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/94675/gabbys-dollhouse-makers-and-bakers-holiday|2026-12-09|Netflix</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Nebula · 9/12] Jet Lag: The Game Season 20</title>
+      <link>https://www.tvmaze.com/shows/66305/jet-lag-the-game</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/66305/jet-lag-the-game|2026-12-09|Nebula</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Paramount+ · 9/12] Lil Kev Season 2</title>
+      <link>https://www.tvmaze.com/shows/82295/lil-kev</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/82295/lil-kev|2026-12-09|Paramount+</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Prime Video · 9/12] Maxton Hall Season 3</title>
+      <link>https://www.tvmaze.com/shows/63973/maxton-hall</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/63973/maxton-hall|2026-12-09|Prime Video</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · iQIYI · 9/12] Yunchu's Vengeance Season 1</title>
+      <link>https://www.tvmaze.com/shows/89177/yunchus-vengeance</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/89177/yunchus-vengeance|2026-12-09|iQIYI</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
