@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:57:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:22:27 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 6/12] cinématographe</title>
@@ -29,6 +29,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 6/12] Live in Sao Paulo</title>
+      <link>https://www.themoviedb.org/movie/1862678</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1862678|2026-12-06|digital</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · disc · 6/12] One with the Blood</title>
       <link>https://www.themoviedb.org/movie/1839699</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1839699|2026-12-06|disc</guid>
@@ -43,9 +50,9 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [TV series · NTV · 6/12] Hide &amp; Seek Season 2</title>
+      <title>&gt;&gt; [TV series · Hulu Japan · 6/12] Hide &amp; Seek Season 2</title>
       <link>https://www.tvmaze.com/shows/94854/hide-seek</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/94854/hide-seek|2026-12-06|NTV</guid>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/94854/hide-seek|2026-12-06|Hulu Japan</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -60,6 +67,13 @@
       <title>&gt;&gt; [Movie · cinema · 7/12] A Mind Made of Glass</title>
       <link>https://www.themoviedb.org/movie/1841611</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1841611|2026-12-07|cinema</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 7/12] A Sad Day in Paradise</title>
+      <link>https://www.themoviedb.org/movie/1862504</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1862504|2026-12-07|cinema</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -225,13 +239,6 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 9/12] Alan Jackson: The Last Show</title>
-      <link>https://www.themoviedb.org/movie/1860468</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1860468|2026-12-09|digital</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · digital · 9/12] Junie's Got the Blues</title>
       <link>https://www.themoviedb.org/movie/1852552</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1852552|2026-12-09|digital</guid>
@@ -342,13 +349,6 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/74333/very-important-people|2026-12-10|Dropout</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 11/12] #ihatemybf</title>
-      <link>https://www.themoviedb.org/movie/1827201</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1827201|2026-12-11|digital</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 11/12] A Mother For An Hour</title>
@@ -624,13 +624,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 11/12] Twenty One Pilots Live In London: All Points East</title>
-      <link>https://www.themoviedb.org/movie/1842730</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1842730|2026-12-11|digital</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · cinema · 11/12] Zero A.D.: The Birth of Christ</title>
       <link>https://www.themoviedb.org/movie/1408207</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1408207|2026-12-11|cinema</guid>
@@ -676,6 +669,13 @@
       <title>&gt;&gt; [Movie · cinema · 12/12] Just Relax</title>
       <link>https://www.themoviedb.org/movie/1821756</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1821756|2026-12-12|cinema</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 12/12] LE GROTTE PARTE II OLTRETOMBA!</title>
+      <link>https://www.themoviedb.org/movie/1862690</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1862690|2026-12-12|disc</guid>
       <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
