@@ -5,113 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:21:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:57:42 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 5/12] Anchorless</title>
-      <link>https://www.themoviedb.org/movie/1418397</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1418397|2026-12-05|digital</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 5/12] Bare</title>
-      <link>https://www.themoviedb.org/movie/1707945</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1707945|2026-12-05|digital</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 5/12] Behind You</title>
-      <link>https://www.themoviedb.org/movie/1711365</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1711365|2026-12-05|digital</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 5/12] Daughters of the Late Colonel</title>
-      <link>https://www.themoviedb.org/movie/1660299</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1660299|2026-12-05|cinema</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 5/12] Get Lost</title>
-      <link>https://www.themoviedb.org/movie/1732807</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1732807|2026-12-05|cinema</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 5/12] Jet Lag: The Game - Hide + Seek Italy</title>
-      <link>https://www.themoviedb.org/movie/1848085</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1848085|2026-12-05|cinema</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 5/12] my hamster video</title>
-      <link>https://www.themoviedb.org/movie/1833997</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1833997|2026-12-05|cinema</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 5/12] Precipice</title>
-      <link>https://www.themoviedb.org/movie/1587392</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1587392|2026-12-05|cinema</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 5/12] Rainbow Dash Presents: The Big Little Pony Hippo Film</title>
-      <link>https://www.themoviedb.org/movie/1755859</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1755859|2026-12-05|digital</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 5/12] Seldom Seen</title>
-      <link>https://www.themoviedb.org/movie/1828723</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1828723|2026-12-05|cinema</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 5/12] Visitation</title>
-      <link>https://www.themoviedb.org/movie/1764608</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1764608|2026-12-05|digital</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 5/12] White Feather (on the morning after)</title>
-      <link>https://www.themoviedb.org/movie/1861810</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1861810|2026-12-05|digital</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Weverse · 5/12] Asia Artist Awards Season 2026</title>
-      <link>https://www.tvmaze.com/shows/59448/asia-artist-awards</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/59448/asia-artist-awards|2026-12-05|Weverse</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · BBC iPlayer · 5/12] CBeebies Panto Season 2026</title>
-      <link>https://www.tvmaze.com/shows/23019/cbeebies-panto</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/23019/cbeebies-panto|2026-12-05|BBC iPlayer</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Viki · 5/12] Our first love Season 1</title>
-      <link>https://www.tvmaze.com/shows/96140/our-first-love</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96140/our-first-love|2026-12-05|Viki</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 6/12] cinématographe</title>
       <link>https://www.themoviedb.org/movie/1860043</link>
@@ -762,6 +657,83 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/95928/timberlake|2026-12-11|Apple TV</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] Enervo</title>
+      <link>https://www.themoviedb.org/movie/1665183</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1665183|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] I Wish This Was Real</title>
+      <link>https://www.themoviedb.org/movie/1698185</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1698185|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 12/12] Just Relax</title>
+      <link>https://www.themoviedb.org/movie/1821756</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1821756|2026-12-12|cinema</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] Marrow</title>
+      <link>https://www.themoviedb.org/movie/1501953</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1501953|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] Phoenix Jones: The Rise and Fall of a Real Life Superhero</title>
+      <link>https://www.themoviedb.org/movie/1629043</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1629043|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] Picture Show</title>
+      <link>https://www.themoviedb.org/movie/1822935</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1822935|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 12/12] Split Mica</title>
+      <link>https://www.themoviedb.org/movie/1823152</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1823152|2026-12-12|cinema</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 12/12] Starlight</title>
+      <link>https://www.themoviedb.org/movie/1358274</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1358274|2026-12-12|cinema</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] Strange Apparitions</title>
+      <link>https://www.themoviedb.org/movie/1848138</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1848138|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] the eternal sunshine tour</title>
+      <link>https://www.themoviedb.org/movie/1841136</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1841136|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 12/12] Unmatched</title>
+      <link>https://www.themoviedb.org/movie/1797629</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1797629|2026-12-12|digital</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
   </channel>
 </rss>
