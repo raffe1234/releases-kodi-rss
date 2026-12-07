@@ -5,8 +5,15 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:12:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:45:43 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/12] A Light In This World</title>
+      <link>https://www.themoviedb.org/movie/1866431</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1866431|2026-12-07|digital</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 7/12] A Mind Made of Glass</title>
       <link>https://www.themoviedb.org/movie/1841611</link>
@@ -18,6 +25,20 @@
       <title>&gt;&gt; [Movie · cinema · 7/12] A Sad Day in Paradise</title>
       <link>https://www.themoviedb.org/movie/1862504</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1862504|2026-12-07|cinema</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/12] A Warhol Christmas</title>
+      <link>https://www.themoviedb.org/movie/1865989</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1865989|2026-12-07|digital</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/12] Crowned Part 1 - Kodiak 100</title>
+      <link>https://www.themoviedb.org/movie/1866392</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1866392|2026-12-07|digital</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -39,6 +60,20 @@
       <title>&gt;&gt; [Movie · digital · 7/12] On the Fort Day of Christmas: A Bob's Burgers Holiday Short</title>
       <link>https://www.themoviedb.org/movie/1794619</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1794619|2026-12-07|digital</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 7/12] Society of the Swallowing</title>
+      <link>https://www.themoviedb.org/movie/1856084</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1856084|2026-12-07|cinema</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/12] Visitant</title>
+      <link>https://www.themoviedb.org/movie/1866169</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1866169|2026-12-07|digital</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -95,6 +130,13 @@
       <title>&gt;&gt; [Movie · disc · 8/12] Implosion</title>
       <link>https://www.themoviedb.org/movie/1795720</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1795720|2026-12-08|disc</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 8/12] Keynote</title>
+      <link>https://www.themoviedb.org/movie/1827491</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1827491|2026-12-08|cinema</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -197,6 +239,20 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 9/12] Sing: Holiday Dance-Off</title>
+      <link>https://www.themoviedb.org/movie/1866031</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1866031|2026-12-09|digital</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 9/12] Bunt Season 1</title>
+      <link>https://www.tvmaze.com/shows/96390/bunt</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96390/bunt|2026-12-09|Netflix</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Netflix · 9/12] Gabby's Dollhouse: Makers and Bakers Holiday Season 1</title>
       <link>https://www.tvmaze.com/shows/94675/gabbys-dollhouse-makers-and-bakers-holiday</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/94675/gabbys-dollhouse-makers-and-bakers-holiday|2026-12-09|Netflix</guid>
@@ -221,6 +277,13 @@
       <title>&gt;&gt; [TV series · Prime Video · 9/12] Maxton Hall Season 3</title>
       <link>https://www.tvmaze.com/shows/63973/maxton-hall</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/63973/maxton-hall|2026-12-09|Prime Video</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 9/12] Rauls Season 1</title>
+      <link>https://www.tvmaze.com/shows/96391/rauls</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96391/rauls|2026-12-09|Netflix</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -379,6 +442,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 11/12] Count On Me</title>
+      <link>https://www.themoviedb.org/movie/1866437</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1866437|2026-12-11|digital</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 11/12] Duped (The Jezbel Experience)</title>
       <link>https://www.themoviedb.org/movie/1250854</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1250854|2026-12-11|cinema</guid>
@@ -526,7 +596,7 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 11/12] Suhari - A Sword Dance</title>
+      <title>&gt;&gt; [Movie · digital · 11/12] Suhari</title>
       <link>https://www.themoviedb.org/movie/1487660</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1487660|2026-12-11|digital</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
@@ -568,9 +638,23 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · cinema · 11/12] The Matadors</title>
+      <link>https://www.themoviedb.org/movie/927711</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/927711|2026-12-11|cinema</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 11/12] The Secret Lives of Baba Segi's Wives</title>
       <link>https://www.themoviedb.org/movie/1744003</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1744003|2026-12-11|cinema</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 11/12] The Service</title>
+      <link>https://www.themoviedb.org/movie/1863442</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1863442|2026-12-11|digital</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
