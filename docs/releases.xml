@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:05:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:50:31 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · cinema · 13/12] Countercurrents</title>
@@ -36,6 +36,20 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 13/12] Your Car's Extended Warranty</title>
+      <link>https://www.themoviedb.org/movie/1875049</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1875049|2026-12-13|digital</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 13/12] Zoinks!: Bump in the Night</title>
+      <link>https://www.themoviedb.org/movie/1877019</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1877019|2026-12-13|digital</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Fox Nation · 13/12] Martin Scorsese Presents: The Saints Season 3</title>
       <link>https://www.tvmaze.com/shows/80671/martin-scorsese-presents-the-saints</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/80671/martin-scorsese-presents-the-saints|2026-12-13|Fox Nation</guid>
@@ -46,6 +60,20 @@
       <title>&gt;&gt; [Movie · cinema · 14/12] An Ex-Hooker's Christmas Nightmare</title>
       <link>https://www.themoviedb.org/movie/1863404</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1863404|2026-12-14|cinema</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 14/12] Cora</title>
+      <link>https://www.themoviedb.org/movie/1877222</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1877222|2026-12-14|cinema</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 14/12] Genesis</title>
+      <link>https://www.themoviedb.org/movie/1878395</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1878395|2026-12-14|digital</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -134,9 +162,23 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 15/12] Chairio &amp; Toiletta</title>
+      <link>https://www.themoviedb.org/movie/1857059</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1857059|2026-12-15|digital</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 15/12] Cheer Bloody Murder</title>
       <link>https://www.themoviedb.org/movie/926382</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/926382|2026-12-15|digital</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 15/12] Dune: Part Three</title>
+      <link>https://www.themoviedb.org/movie/1170608</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1170608|2026-12-15|cinema</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -309,6 +351,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 16/12] Hello! Pikmin: Train</title>
+      <link>https://www.themoviedb.org/movie/1878227</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1878227|2026-12-16|digital</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 16/12] THE CARRIER OF THE WANDERING PLASTIC BAG</title>
       <link>https://www.themoviedb.org/movie/1808844</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1808844|2026-12-16|digital</guid>
@@ -459,13 +508,6 @@
       <title>&gt;&gt; [Movie · digital · 18/12] Despite Everything</title>
       <link>https://www.themoviedb.org/movie/1429867</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1429867|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Dune: Part Three</title>
-      <link>https://www.themoviedb.org/movie/1170608</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1170608|2026-12-18|cinema</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
