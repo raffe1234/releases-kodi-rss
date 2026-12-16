@@ -5,225 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:36:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:56:22 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] African Kung-Fu Nazis</title>
-      <link>https://www.themoviedb.org/movie/735933</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/735933|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] American Theater</title>
-      <link>https://www.themoviedb.org/movie/1405753</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1405753|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] An Ex-Hooker's Christmas Nightmare</title>
-      <link>https://www.themoviedb.org/movie/1863404</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1863404|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 15/12] Artificial</title>
-      <link>https://www.themoviedb.org/movie/1492198</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1492198|2026-12-15|cinema</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Batman: Knightfall Part 2: Knightquest</title>
-      <link>https://www.themoviedb.org/movie/1389765</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1389765|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] Batman: Knightfall Part 2: Knightquest</title>
-      <link>https://www.themoviedb.org/movie/1389765</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1389765|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] By Any Means</title>
-      <link>https://www.themoviedb.org/movie/1380417</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1380417|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Chairio &amp; Toiletta</title>
-      <link>https://www.themoviedb.org/movie/1857059</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1857059|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Cheer Bloody Murder</title>
-      <link>https://www.themoviedb.org/movie/926382</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/926382|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Entre las vías: La historia del tren en Puerto Rico</title>
-      <link>https://www.themoviedb.org/movie/1376085</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1376085|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Holding The Flame</title>
-      <link>https://www.themoviedb.org/movie/1880237</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1880237|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] I Play Rocky</title>
-      <link>https://www.themoviedb.org/movie/1286656</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1286656|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Namaslay</title>
-      <link>https://www.themoviedb.org/movie/1731343</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1731343|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Paper Tiger</title>
-      <link>https://www.themoviedb.org/movie/1381273</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1381273|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 15/12] Parallel</title>
-      <link>https://www.themoviedb.org/movie/1694225</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1694225|2026-12-15|cinema</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] Sense and Sensibility</title>
-      <link>https://www.themoviedb.org/movie/1503762</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1503762|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] Spider-Man: Brand New Day</title>
-      <link>https://www.themoviedb.org/movie/969681</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/969681|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Street Birds</title>
-      <link>https://www.themoviedb.org/movie/1879146</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1879146|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 15/12] Teenage Sex and Death at Camp Miasma</title>
-      <link>https://www.themoviedb.org/movie/1240889</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1240889|2026-12-15|disc</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] The Champs</title>
-      <link>https://www.themoviedb.org/movie/1620662</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1620662|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] The Chosen: The Three Kings</title>
-      <link>https://www.themoviedb.org/movie/1822888</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1822888|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 15/12] The Day She Returns</title>
-      <link>https://www.themoviedb.org/movie/1498915</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1498915|2026-12-15|cinema</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] True to the Game: Quadir's Redemption</title>
-      <link>https://www.themoviedb.org/movie/1812061</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1812061|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] Victorian Psycho</title>
-      <link>https://www.themoviedb.org/movie/1379486</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1379486|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 15/12] You Can't Leave</title>
-      <link>https://www.themoviedb.org/movie/1760638</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1760638|2026-12-15|digital</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · NRK TV · 15/12] Bløggerne Season 1</title>
-      <link>https://www.tvmaze.com/shows/96078/bloggerne</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96078/bloggerne|2026-12-15|NRK TV</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Prime Video · 15/12] Eşref Tek Season 1</title>
-      <link>https://www.tvmaze.com/shows/96169/esref-tek</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96169/esref-tek|2026-12-15|Prime Video</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · ESPN+ · 15/12] Inside the College Football Playoff Season 8</title>
-      <link>https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff|2026-12-15|ESPN+</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 15/12] My Next Guest Needs No Introduction Season 7</title>
-      <link>https://www.tvmaze.com/shows/34258/my-next-guest-needs-no-introduction</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/34258/my-next-guest-needs-no-introduction|2026-12-15|Netflix</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 15/12] Sunshine Girls Season 1</title>
-      <link>https://www.tvmaze.com/shows/93570/sunshine-girls</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/93570/sunshine-girls|2026-12-15|Netflix</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · tabii · 15/12] Çırak Season 2</title>
-      <link>https://www.tvmaze.com/shows/83944/cirak</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/83944/cirak|2026-12-15|tabii</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 16/12] A Deadly Affair: The Pamela Smart Story</title>
       <link>https://www.themoviedb.org/movie/1831555</link>
@@ -382,6 +165,13 @@
       <title>&gt;&gt; [TV series · Peacock · 17/12] Ted: The Animated Series Season 1</title>
       <link>https://www.tvmaze.com/shows/84576/ted-the-animated-series</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/84576/ted-the-animated-series|2026-12-17|Peacock</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Youku · 17/12] True Love in Disguise Season 1</title>
+      <link>https://www.tvmaze.com/shows/76435/true-love-in-disguise</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76435/true-love-in-disguise|2026-12-17|Youku</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -762,6 +552,55 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/56741/untold|2026-12-21|Netflix</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 22/12] Crawlers</title>
+      <link>https://www.themoviedb.org/movie/1376400</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1376400|2026-12-22|disc</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 22/12] Hope</title>
+      <link>https://www.themoviedb.org/movie/1058424</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1058424|2026-12-22|disc</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Jump Scare</title>
+      <link>https://www.themoviedb.org/movie/1560615</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1560615|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Louis I., King of the Sheep</title>
+      <link>https://www.themoviedb.org/movie/927064</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/927064|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Shrimp Toast</title>
+      <link>https://www.themoviedb.org/movie/1816197</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1816197|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] The Cat in the Hat</title>
+      <link>https://www.themoviedb.org/movie/1117898</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1117898|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 22/12] The Greatest Showdown</title>
+      <link>https://www.themoviedb.org/movie/1726370</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1726370|2026-12-22|cinema</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
   </channel>
 </rss>
