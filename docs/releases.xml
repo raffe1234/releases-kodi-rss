@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:56:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:57:19 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 16/12] A Deadly Affair: The Pamela Smart Story</title>
@@ -92,9 +92,30 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · iQIYI · 16/12] Qing Zai Hao Hao Huo Yi Ci Season 1</title>
+      <link>https://www.tvmaze.com/shows/91432/qing-zai-hao-hao-huo-yi-ci</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/91432/qing-zai-hao-hao-huo-yi-ci|2026-12-16|iQIYI</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Binge · 16/12] Shannon Bennett: Pressure Cooker Season 1</title>
+      <link>https://www.tvmaze.com/shows/96598/shannon-bennett-pressure-cooker</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96598/shannon-bennett-pressure-cooker|2026-12-16|Binge</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · iQIYI · 16/12] The Guang Zhou Age Season 1</title>
       <link>https://www.tvmaze.com/shows/69748/the-guang-zhou-age</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/69748/the-guang-zhou-age|2026-12-16|iQIYI</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Иви · 16/12] Инь и Ян Season 1</title>
+      <link>https://www.tvmaze.com/shows/96601/in-i-an</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96601/in-i-an|2026-12-16|Иви</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -358,13 +379,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Tinseltown High</title>
-      <link>https://www.themoviedb.org/movie/1799077</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1799077|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · digital · 18/12] Voicemails</title>
       <link>https://www.themoviedb.org/movie/1827118</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1827118|2026-12-18|digital</guid>
@@ -552,6 +566,13 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/56741/untold|2026-12-21|Netflix</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 22/12] Concert in Our Heads</title>
+      <link>https://www.themoviedb.org/movie/1882861</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1882861|2026-12-22|cinema</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · disc · 22/12] Crawlers</title>
