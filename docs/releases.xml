@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:20:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:48:09 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 17/12] Chor Nikal Ke Bhaga 2</title>
@@ -18,6 +18,20 @@
       <title>&gt;&gt; [Movie · digital · 17/12] Euphorix-9</title>
       <link>https://www.themoviedb.org/movie/1829221</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1829221|2026-12-17|digital</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 17/12] Fix</title>
+      <link>https://www.themoviedb.org/movie/1884255</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1884255|2026-12-17|digital</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 17/12] Observation</title>
+      <link>https://www.themoviedb.org/movie/1880837</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1880837|2026-12-17|digital</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -36,9 +50,23 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 17/12] Bao Gao Shan Chang You Guai Wu Season 1</title>
+      <link>https://www.tvmaze.com/shows/96617/bao-gao-shan-chang-you-guai-wu</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96617/bao-gao-shan-chang-you-guai-wu|2026-12-17|Tencent QQ</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Prime Video · 17/12] Call Me Bae Season 2</title>
       <link>https://www.tvmaze.com/shows/75469/call-me-bae</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/75469/call-me-bae|2026-12-17|Prime Video</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · iQIYI · 17/12] Kill to Level Up Season 1</title>
+      <link>https://www.tvmaze.com/shows/95585/kill-to-level-up</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/95585/kill-to-level-up|2026-12-17|iQIYI</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -85,6 +113,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Bilibili · 17/12] The First Order Season 2</title>
+      <link>https://www.tvmaze.com/shows/69970/the-first-order</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/69970/the-first-order|2026-12-17|Bilibili</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Youku · 17/12] True Love in Disguise Season 1</title>
       <link>https://www.tvmaze.com/shows/76435/true-love-in-disguise</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/76435/true-love-in-disguise|2026-12-17|Youku</guid>
@@ -97,6 +132,13 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/84274/unaccustomed-earth|2026-12-17|Netflix</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 18/12] After the Silence</title>
+      <link>https://www.themoviedb.org/movie/1393964</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1393964|2026-12-18|digital</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 18/12] Avengers: Doomsday</title>
@@ -442,9 +484,23 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 21/12] Orphans' New Year Gifts</title>
+      <link>https://www.themoviedb.org/movie/1878607</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1878607|2026-12-21|digital</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 21/12] The Incredible Art of Cloning</title>
       <link>https://www.themoviedb.org/movie/1870672</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1870672|2026-12-21|digital</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 21/12] The Unbeatable Mr. Donald</title>
+      <link>https://www.themoviedb.org/movie/1879768</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1879768|2026-12-21|digital</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
