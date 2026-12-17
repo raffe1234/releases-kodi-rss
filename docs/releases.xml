@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:56:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:20:58 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 17/12] Chor Nikal Ke Bhaga 2</title>
@@ -39,6 +39,13 @@
       <title>&gt;&gt; [TV series · Prime Video · 17/12] Call Me Bae Season 2</title>
       <link>https://www.tvmaze.com/shows/75469/call-me-bae</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/75469/call-me-bae|2026-12-17|Prime Video</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 17/12] Lian Qi Lian Le San Qian Nian Season 2</title>
+      <link>https://www.tvmaze.com/shows/90560/lian-qi-lian-le-san-qian-nian</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/90560/lian-qi-lian-le-san-qian-nian|2026-12-17|Tencent QQ</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -90,13 +97,6 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/84274/unaccustomed-earth|2026-12-17|Netflix</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] After the Silence</title>
-      <link>https://www.themoviedb.org/movie/1393964</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1393964|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 18/12] Avengers: Doomsday</title>
@@ -445,13 +445,6 @@
       <title>&gt;&gt; [Movie · digital · 21/12] The Incredible Art of Cloning</title>
       <link>https://www.themoviedb.org/movie/1870672</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1870672|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] The Unbeatable Mr. Donald</title>
-      <link>https://www.themoviedb.org/movie/1879768</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1879768|2026-12-21|digital</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
