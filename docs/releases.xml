@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:51:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:46:56 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 18/12] After the Silence</title>
@@ -25,6 +25,13 @@
       <title>&gt;&gt; [Movie · cinema · 18/12] Avengers: Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1003596|2026-12-18|cinema</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 18/12] Big Ben</title>
+      <link>https://www.themoviedb.org/movie/1885982</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885982|2026-12-18|digital</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -99,6 +106,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 18/12] Gremlins: The Rough Cut</title>
+      <link>https://www.themoviedb.org/movie/1885310</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885310|2026-12-18|digital</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 18/12] Gym “Hometown Hero” Doc</title>
       <link>https://www.themoviedb.org/movie/1820566</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1820566|2026-12-18|cinema</guid>
@@ -169,6 +183,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 18/12] Stationary</title>
+      <link>https://www.themoviedb.org/movie/1886031</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1886031|2026-12-18|digital</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 18/12] The Alice Paradox</title>
       <link>https://www.themoviedb.org/movie/1614487</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1614487|2026-12-18|digital</guid>
@@ -228,13 +249,6 @@
       <title>&gt;&gt; [TV series · Netflix · 18/12] Chiranjeevi's Megaverse Season 1</title>
       <link>https://www.tvmaze.com/shows/96556/chiranjeevis-megaverse</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96556/chiranjeevis-megaverse|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · iQIYI · 18/12] Extreme Punishment Suit Season 1</title>
-      <link>https://www.tvmaze.com/shows/81451/extreme-punishment-suit</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/81451/extreme-punishment-suit|2026-12-18|iQIYI</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -316,11 +330,39 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · iQIYI · 18/12] Sentencing Season 1</title>
+      <link>https://www.tvmaze.com/shows/81451/sentencing</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/81451/sentencing|2026-12-18|iQIYI</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · MBS · 18/12] The Yakuza Boss's Beloved Season 2</title>
       <link>https://www.tvmaze.com/shows/86401/the-yakuza-bosss-beloved</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/86401/the-yakuza-bosss-beloved|2026-12-18|MBS</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 18/12] Tian Ce San Guo Season 1</title>
+      <link>https://www.tvmaze.com/shows/96615/tian-ce-san-guo</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96615/tian-ce-san-guo|2026-12-18|Tencent QQ</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 19/12] A Milkman Christmas</title>
+      <link>https://www.themoviedb.org/movie/1886131</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1886131|2026-12-19|digital</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 19/12] AEW Worlds End 2026: The Buy In</title>
+      <link>https://www.themoviedb.org/movie/1885953</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885953|2026-12-19|digital</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 19/12] She Doesn't Work Here</title>
@@ -484,6 +526,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Smile For The Camera</title>
+      <link>https://www.themoviedb.org/movie/1881294</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1881294|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 22/12] The Cat in the Hat</title>
       <link>https://www.themoviedb.org/movie/1117898</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1117898|2026-12-22|digital</guid>
@@ -494,6 +543,13 @@
       <title>&gt;&gt; [Movie · cinema · 22/12] The Greatest Showdown</title>
       <link>https://www.themoviedb.org/movie/1726370</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1726370|2026-12-22|cinema</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 22/12] The Jinkx And Dela Holiday Show 2026</title>
+      <link>https://www.themoviedb.org/movie/1885561</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885561|2026-12-22|cinema</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -648,6 +704,13 @@
       <title>&gt;&gt; [TV series · Netflix · 24/12] Emily in Paris Season 6</title>
       <link>https://www.tvmaze.com/shows/41632/emily-in-paris</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/41632/emily-in-paris|2026-12-24|Netflix</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 24/12] Us in Wonderland Season 1</title>
+      <link>https://www.tvmaze.com/shows/86085/us-in-wonderland</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/86085/us-in-wonderland|2026-12-24|Tencent QQ</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
