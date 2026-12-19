@@ -5,351 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:46:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:14:22 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] After the Silence</title>
-      <link>https://www.themoviedb.org/movie/1393964</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1393964|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] APPETITE</title>
-      <link>https://www.themoviedb.org/movie/1884388</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1884388|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Avengers: Doomsday</title>
-      <link>https://www.themoviedb.org/movie/1003596</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1003596|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Big Ben</title>
-      <link>https://www.themoviedb.org/movie/1885982</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885982|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Carnal Inferno</title>
-      <link>https://www.themoviedb.org/movie/1698595</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1698595|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Clarissa</title>
-      <link>https://www.themoviedb.org/movie/1630464</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1630464|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Crappy Birthday to You</title>
-      <link>https://www.themoviedb.org/movie/1619544</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1619544|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Despite Everything</title>
-      <link>https://www.themoviedb.org/movie/1429867</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1429867|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Dune: Part Three</title>
-      <link>https://www.themoviedb.org/movie/1170608</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1170608|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Evangelion: 3.0 You Can (Not) Redo</title>
-      <link>https://www.themoviedb.org/movie/75629</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/75629|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Found You</title>
-      <link>https://www.themoviedb.org/movie/1874417</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1874417|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] FREE</title>
-      <link>https://www.themoviedb.org/movie/1749565</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1749565|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Frostbite</title>
-      <link>https://www.themoviedb.org/movie/1481529</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1481529|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Gary Gulman: Grandiloquent</title>
-      <link>https://www.themoviedb.org/movie/1859842</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1859842|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Gremlins: The Rough Cut</title>
-      <link>https://www.themoviedb.org/movie/1885310</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885310|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Gym “Hometown Hero” Doc</title>
-      <link>https://www.themoviedb.org/movie/1820566</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1820566|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Isaiah’s Phone</title>
-      <link>https://www.themoviedb.org/movie/1462276</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1462276|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Killing Castro</title>
-      <link>https://www.themoviedb.org/movie/1213643</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1213643|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] La Gradiva</title>
-      <link>https://www.themoviedb.org/movie/1154730</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1154730|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Love Is All You Need</title>
-      <link>https://www.themoviedb.org/movie/1804520</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1804520|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story</title>
-      <link>https://www.themoviedb.org/movie/1852796</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1852796|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Miss Communication</title>
-      <link>https://www.themoviedb.org/movie/1879885</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1879885|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Prodigal Son</title>
-      <link>https://www.themoviedb.org/movie/1416153</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1416153|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Ray Gunn</title>
-      <link>https://www.themoviedb.org/movie/940009</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/940009|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Shit Film 5: Final Wars</title>
-      <link>https://www.themoviedb.org/movie/1828666</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1828666|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Stationary</title>
-      <link>https://www.themoviedb.org/movie/1886031</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1886031|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] The Alice Paradox</title>
-      <link>https://www.themoviedb.org/movie/1614487</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1614487|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 18/12] The Optimist</title>
-      <link>https://www.themoviedb.org/movie/1129188</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1129188|2026-12-18|disc</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] The Other World</title>
-      <link>https://www.themoviedb.org/movie/1830386</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1830386|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] The Raven of Baltimore City</title>
-      <link>https://www.themoviedb.org/movie/1175410</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1175410|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Tinseltown High</title>
-      <link>https://www.themoviedb.org/movie/1799077</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1799077|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 18/12] Voicemails</title>
-      <link>https://www.themoviedb.org/movie/1827118</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1827118|2026-12-18|digital</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 18/12] Without a Trace</title>
-      <link>https://www.themoviedb.org/movie/1666544</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1666544|2026-12-18|cinema</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Chasing Shadows Season 1</title>
-      <link>https://www.tvmaze.com/shows/96555/chasing-shadows</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96555/chasing-shadows|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Chiranjeevi's Megaverse Season 1</title>
-      <link>https://www.tvmaze.com/shows/96556/chiranjeevis-megaverse</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96556/chiranjeevis-megaverse|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · VTM · 18/12] Familie Backeljau Season 5</title>
-      <link>https://www.tvmaze.com/shows/3370/familie-backeljau</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/3370/familie-backeljau|2026-12-18|VTM</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Coupang Play · 18/12] Family Planning Season 2</title>
-      <link>https://www.tvmaze.com/shows/80525/family-planning</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/80525/family-planning|2026-12-18|Coupang Play</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Paramount+ · 18/12] Frisco King Season 1</title>
-      <link>https://www.tvmaze.com/shows/85216/frisco-king</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/85216/frisco-king|2026-12-18|Paramount+</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Canal+ · 18/12] GON Season 1</title>
-      <link>https://www.tvmaze.com/shows/96625/gon</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96625/gon|2026-12-18|Canal+</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · GagaOOLala · 18/12] HeartHunt Season 1</title>
-      <link>https://www.tvmaze.com/shows/96526/hearthunt</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96526/hearthunt|2026-12-18|GagaOOLala</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Living the Dream Season 1</title>
-      <link>https://www.tvmaze.com/shows/95766/living-the-dream</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/95766/living-the-dream|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Prime Video · 18/12] LOL: Si te ríes, pierdes Season 3</title>
-      <link>https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes|2026-12-18|Prime Video</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Maestro Season 4</title>
-      <link>https://www.tvmaze.com/shows/65980/maestro</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/65980/maestro|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Más allá de la sociedad Season 1</title>
-      <link>https://www.tvmaze.com/shows/93005/mas-alla-de-la-sociedad</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/93005/mas-alla-de-la-sociedad|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Raising The Cannons Season 1</title>
-      <link>https://www.tvmaze.com/shows/95753/raising-the-cannons</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/95753/raising-the-cannons|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 18/12] Secreto Millonario Season 1</title>
-      <link>https://www.tvmaze.com/shows/95852/secreto-millonario</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/95852/secreto-millonario|2026-12-18|Netflix</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · iQIYI · 18/12] Sentencing Season 1</title>
-      <link>https://www.tvmaze.com/shows/81451/sentencing</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/81451/sentencing|2026-12-18|iQIYI</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · MBS · 18/12] The Yakuza Boss's Beloved Season 2</title>
-      <link>https://www.tvmaze.com/shows/86401/the-yakuza-bosss-beloved</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/86401/the-yakuza-bosss-beloved|2026-12-18|MBS</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 18/12] Tian Ce San Guo Season 1</title>
-      <link>https://www.tvmaze.com/shows/96615/tian-ce-san-guo</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96615/tian-ce-san-guo|2026-12-18|Tencent QQ</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 19/12] A Milkman Christmas</title>
       <link>https://www.themoviedb.org/movie/1886131</link>
@@ -726,6 +383,188 @@
       <link>https://www.tvmaze.com/shows/92004/lila</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/92004/lila|2026-12-24|Start</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] A GRCmas Carol</title>
+      <link>https://www.themoviedb.org/movie/1761463</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1761463|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Bye Ol' Dentistry: Heal the Whole</title>
+      <link>https://www.themoviedb.org/movie/1826016</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1826016|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Coward</title>
+      <link>https://www.themoviedb.org/movie/1437981</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1437981|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Dream Man</title>
+      <link>https://www.themoviedb.org/movie/1884438</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1884438|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Fatherland</title>
+      <link>https://www.themoviedb.org/movie/1437696</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1437696|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] GROTESQQQUE</title>
+      <link>https://www.themoviedb.org/movie/1313587</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1313587|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Guttural</title>
+      <link>https://www.themoviedb.org/movie/1863473</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1863473|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Happy to Help</title>
+      <link>https://www.themoviedb.org/movie/1813012</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1813012|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] High Noon</title>
+      <link>https://www.themoviedb.org/movie/1883667</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1883667|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Jumanji: Open World</title>
+      <link>https://www.themoviedb.org/movie/1260649</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1260649|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Mission: Cross 2</title>
+      <link>https://www.themoviedb.org/movie/1579433</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1579433|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Mr. Irrelevant</title>
+      <link>https://www.themoviedb.org/movie/1372443</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1372443|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Once Again</title>
+      <link>https://www.themoviedb.org/movie/1884308</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1884308|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] PRACTICE</title>
+      <link>https://www.themoviedb.org/movie/1814007</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1814007|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Rematched</title>
+      <link>https://www.themoviedb.org/movie/1797649</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1797649|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Split Rock</title>
+      <link>https://www.themoviedb.org/movie/1517753</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1517753|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] The Dootle Dots Movie</title>
+      <link>https://www.themoviedb.org/movie/1883023</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1883023|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] The Verdict</title>
+      <link>https://www.themoviedb.org/movie/1883526</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1883526|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Werwulf</title>
+      <link>https://www.themoviedb.org/movie/1421903</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1421903|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] WHITEMAN</title>
+      <link>https://www.themoviedb.org/movie/1731126</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1731126|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] wyrdo</title>
+      <link>https://www.themoviedb.org/movie/1711282</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1711282|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Your Name Means I Love You</title>
+      <link>https://www.themoviedb.org/movie/1685005</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1685005|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · FOD · 25/12] Aquaman Season 1</title>
+      <link>https://www.tvmaze.com/shows/95580/aquaman</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/95580/aquaman|2026-12-25|FOD</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 25/12] Call the Midwife: Sisters in Arms Season 1</title>
+      <link>https://www.tvmaze.com/shows/91075/call-the-midwife-sisters-in-arms</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/91075/call-the-midwife-sisters-in-arms|2026-12-25|BBC iPlayer</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · HBO Max · 25/12] Harry Potter Season 1</title>
+      <link>https://www.tvmaze.com/shows/68803/harry-potter</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/68803/harry-potter|2026-12-25|HBO Max</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · WheelHouse TV · 25/12] Knight Rider: Declassified Season 1</title>
+      <link>https://www.tvmaze.com/shows/92081/knight-rider-declassified</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/92081/knight-rider-declassified|2026-12-25|WheelHouse TV</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
