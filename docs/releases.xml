@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:17:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:22:17 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 20/12] Punk Rock Kids</title>
@@ -32,13 +32,6 @@
       <title>&gt;&gt; [TV series · Ruutu+ · 20/12] Kylmään kadonneet Season 1</title>
       <link>https://www.tvmaze.com/shows/94899/kylmaan-kadonneet</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/94899/kylmaan-kadonneet|2026-12-20|Ruutu+</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · BBC iPlayer · 20/12] The Secret Diary of Adrian Mole Aged 13¾ Season 1</title>
-      <link>https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34|2026-12-20|BBC iPlayer</guid>
       <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -90,6 +83,13 @@
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1827575|2026-12-21|digital</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · VRT MAX · 21/12] Altijd welkom Season 1</title>
+      <link>https://www.tvmaze.com/shows/93617/altijd-welkom</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/93617/altijd-welkom|2026-12-21|VRT MAX</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
     </item>
     <item>
       <title>&gt;&gt; [TV series · AMC+ · 21/12] Anne Rice's Mayfair Witches Season 3</title>
@@ -181,6 +181,13 @@
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1885561|2026-12-22|cinema</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 22/12] The Secret Diary of Adrian Mole Aged 13¾ Season 1</title>
+      <link>https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34|2026-12-22|BBC iPlayer</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 23/12] Best Of Joy: Chapter 2 - History</title>
@@ -312,6 +319,13 @@
       <title>&gt;&gt; [Movie · digital · 24/12] ROSALÍA: The LUX TOUR - Live from Miami</title>
       <link>https://www.themoviedb.org/movie/1879724</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1879724|2026-12-24|digital</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 24/12] She Said What?</title>
+      <link>https://www.themoviedb.org/movie/1887414</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887414|2026-12-24|digital</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
