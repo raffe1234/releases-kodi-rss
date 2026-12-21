@@ -5,40 +5,19 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:22:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:52:00 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 20/12] Punk Rock Kids</title>
-      <link>https://www.themoviedb.org/movie/1817161</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1817161|2026-12-20|digital</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 20/12] The Brothers Who Broke Bread</title>
-      <link>https://www.themoviedb.org/movie/1870335</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1870335|2026-12-20|digital</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 20/12] Dong Yuan Season 1</title>
-      <link>https://www.tvmaze.com/shows/92497/dong-yuan</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/92497/dong-yuan|2026-12-20|Tencent QQ</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Ruutu+ · 20/12] Kylmään kadonneet Season 1</title>
-      <link>https://www.tvmaze.com/shows/94899/kylmaan-kadonneet</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/94899/kylmaan-kadonneet|2026-12-20|Ruutu+</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 21/12] Captain Bonanza!</title>
       <link>https://www.themoviedb.org/movie/1727718</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1727718|2026-12-21|cinema</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 21/12] Cost of Living</title>
+      <link>https://www.themoviedb.org/movie/1887668</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887668|2026-12-21|digital</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -60,6 +39,13 @@
       <title>&gt;&gt; [Movie · digital · 21/12] Orphans' New Year Gifts</title>
       <link>https://www.themoviedb.org/movie/1878607</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1878607|2026-12-21|digital</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 21/12] Path of Titans 4 - DUCK DYNASTY</title>
+      <link>https://www.themoviedb.org/movie/1741953</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1741953|2026-12-21|digital</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -95,6 +81,27 @@
       <title>&gt;&gt; [TV series · AMC+ · 21/12] Anne Rice's Mayfair Witches Season 3</title>
       <link>https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches|2026-12-21|AMC+</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Mango TV · 21/12] Gravity of Her Season 1</title>
+      <link>https://www.tvmaze.com/shows/93550/gravity-of-her</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/93550/gravity-of-her|2026-12-21|Mango TV</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 21/12] Jin Gong De Jun Tuan Season 1</title>
+      <link>https://www.tvmaze.com/shows/96644/jin-gong-de-jun-tuan</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96644/jin-gong-de-jun-tuan|2026-12-21|Tencent QQ</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · iQIYI · 21/12] The Mind-Reading Coroner Season 1</title>
+      <link>https://www.tvmaze.com/shows/96360/the-mind-reading-coroner</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96360/the-mind-reading-coroner|2026-12-21|iQIYI</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -351,6 +358,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Youku · 24/12] Purple Dahlia Season 1</title>
+      <link>https://www.tvmaze.com/shows/84919/purple-dahlia</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/84919/purple-dahlia|2026-12-24|Youku</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Tencent QQ · 24/12] Us in Wonderland Season 1</title>
       <link>https://www.tvmaze.com/shows/86085/us-in-wonderland</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/86085/us-in-wonderland|2026-12-24|Tencent QQ</guid>
@@ -375,6 +389,13 @@
       <title>&gt;&gt; [Movie · digital · 25/12] A GRCmas Carol</title>
       <link>https://www.themoviedb.org/movie/1761463</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1761463|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] A Very Merr-HEE Christmas: A HEE Christmas Special</title>
+      <link>https://www.themoviedb.org/movie/1887596</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887596|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -449,6 +470,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Making Muniz</title>
+      <link>https://www.themoviedb.org/movie/1887727</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887727|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 25/12] Mission: Cross 2</title>
       <link>https://www.themoviedb.org/movie/1579433</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1579433|2026-12-25|digital</guid>
@@ -470,6 +498,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Philly</title>
+      <link>https://www.themoviedb.org/movie/982782</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/982782|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 25/12] PRACTICE</title>
       <link>https://www.themoviedb.org/movie/1814007</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1814007|2026-12-25|digital</guid>
@@ -487,6 +522,13 @@
       <title>&gt;&gt; [Movie · digital · 25/12] Split Rock</title>
       <link>https://www.themoviedb.org/movie/1517753</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1517753|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Svengoolie’s Yule Log</title>
+      <link>https://www.themoviedb.org/movie/1887660</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887660|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -607,6 +649,48 @@
       <link>https://www.tvmaze.com/shows/88870/manuna-detstvo-ba</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/88870/manuna-detstvo-ba|2026-12-26|Okko</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 27/12] 3rd FLOOR</title>
+      <link>https://www.themoviedb.org/movie/1726776</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1726776|2026-12-27|digital</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 27/12] Becoming Michael Jackson</title>
+      <link>https://www.themoviedb.org/movie/1875977</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1875977|2026-12-27|digital</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 27/12] How To Make a Killing on YouTube</title>
+      <link>https://www.themoviedb.org/movie/1858176</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1858176|2026-12-27|cinema</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 27/12] KITTY, KITTY!</title>
+      <link>https://www.themoviedb.org/movie/1790452</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1790452|2026-12-27|cinema</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 27/12] Åremorden Season 2</title>
+      <link>https://www.tvmaze.com/shows/65860/aremorden</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/65860/aremorden|2026-12-27|Netflix</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · SVT Play · 27/12] Året Var……. Season 2026</title>
+      <link>https://www.tvmaze.com/shows/89015/aret-var</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/89015/aret-var|2026-12-27|SVT Play</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
