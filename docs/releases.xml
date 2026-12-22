@@ -5,113 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:23:58 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 21/12] Captain Bonanza!</title>
-      <link>https://www.themoviedb.org/movie/1727718</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1727718|2026-12-21|cinema</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] Cost of Living</title>
-      <link>https://www.themoviedb.org/movie/1887668</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887668|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 21/12] Coyote</title>
-      <link>https://www.themoviedb.org/movie/1874692</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1874692|2026-12-21|cinema</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] I Can Only Imagine 2</title>
-      <link>https://www.themoviedb.org/movie/1405769</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1405769|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] Orphans' New Year Gifts</title>
-      <link>https://www.themoviedb.org/movie/1878607</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1878607|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] Path of Titans 4 - DUCK DYNASTY</title>
-      <link>https://www.themoviedb.org/movie/1741953</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1741953|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] The Incredible Art of Cloning</title>
-      <link>https://www.themoviedb.org/movie/1870672</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1870672|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] The Unbeatable Mr. Donald</title>
-      <link>https://www.themoviedb.org/movie/1879768</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1879768|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 21/12] Untold: One Giant Upset</title>
-      <link>https://www.themoviedb.org/movie/1827575</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1827575|2026-12-21|digital</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · VRT MAX · 21/12] Altijd welkom Season 1</title>
-      <link>https://www.tvmaze.com/shows/93617/altijd-welkom</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/93617/altijd-welkom|2026-12-21|VRT MAX</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · AMC+ · 21/12] Anne Rice's Mayfair Witches Season 3</title>
-      <link>https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches|2026-12-21|AMC+</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Mango TV · 21/12] Gravity of Her Season 1</title>
-      <link>https://www.tvmaze.com/shows/93550/gravity-of-her</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/93550/gravity-of-her|2026-12-21|Mango TV</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 21/12] Jin Gong De Jun Tuan Season 1</title>
-      <link>https://www.tvmaze.com/shows/96644/jin-gong-de-jun-tuan</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96644/jin-gong-de-jun-tuan|2026-12-21|Tencent QQ</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · iQIYI · 21/12] The Mind-Reading Coroner Season 1</title>
-      <link>https://www.tvmaze.com/shows/96360/the-mind-reading-coroner</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96360/the-mind-reading-coroner|2026-12-21|iQIYI</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 21/12] Untold Season 8</title>
-      <link>https://www.tvmaze.com/shows/56741/untold</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/56741/untold|2026-12-21|Netflix</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 22/12] Club Kid</title>
       <link>https://www.themoviedb.org/movie/1585239</link>
@@ -137,6 +32,13 @@
       <title>&gt;&gt; [Movie · disc · 22/12] Hope</title>
       <link>https://www.themoviedb.org/movie/1058424</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1058424|2026-12-22|disc</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Jimmy</title>
+      <link>https://www.themoviedb.org/movie/1241478</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1241478|2026-12-22|digital</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -246,6 +148,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · VGTV · 23/12] Ikke lov å le på julaften Season 1</title>
+      <link>https://www.tvmaze.com/shows/96671/ikke-lov-a-le-pa-julaften</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96671/ikke-lov-a-le-pa-julaften|2026-12-23|VGTV</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · AbemaTV · 23/12] Metropolitan Police Department Narcotics Control Division MOGURA Season 2</title>
       <link>https://www.tvmaze.com/shows/96177/metropolitan-police-department-narcotics-control-division-mogura</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96177/metropolitan-police-department-narcotics-control-division-mogura|2026-12-23|AbemaTV</guid>
@@ -333,6 +242,13 @@
       <title>&gt;&gt; [Movie · digital · 24/12] She Said What?</title>
       <link>https://www.themoviedb.org/movie/1887414</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1887414|2026-12-24|digital</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 24/12] The Desperate</title>
+      <link>https://www.themoviedb.org/movie/1644513</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1644513|2026-12-24|digital</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -494,13 +410,6 @@
       <title>&gt;&gt; [Movie · digital · 25/12] Once Again</title>
       <link>https://www.themoviedb.org/movie/1884308</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1884308|2026-12-25|digital</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 25/12] Philly</title>
-      <link>https://www.themoviedb.org/movie/982782</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/982782|2026-12-25|cinema</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -691,6 +600,48 @@
       <link>https://www.tvmaze.com/shows/89015/aret-var</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/89015/aret-var|2026-12-27|SVT Play</guid>
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] Clowns</title>
+      <link>https://www.themoviedb.org/movie/1833576</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1833576|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] Dolphins: My Close Encounters</title>
+      <link>https://www.themoviedb.org/movie/1766439</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1766439|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] Fairy Rort</title>
+      <link>https://www.themoviedb.org/movie/1882998</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1882998|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] I'm on Observation Duty</title>
+      <link>https://www.themoviedb.org/movie/1881311</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1881311|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · TV 2 Play · 28/12] Alle Elsker David Season 8</title>
+      <link>https://www.tvmaze.com/shows/54476/alle-elsker-david</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/54476/alle-elsker-david|2026-12-28|TV 2 Play</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Prime Video · 28/12] One Night in Idaho: The College Murders Season 2</title>
+      <link>https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders|2026-12-28|Prime Video</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
