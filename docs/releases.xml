@@ -5,120 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:59:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:49:13 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Club Kid</title>
-      <link>https://www.themoviedb.org/movie/1585239</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1585239|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 22/12] Concert in Our Heads</title>
-      <link>https://www.themoviedb.org/movie/1882861</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1882861|2026-12-22|cinema</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 22/12] Crawlers</title>
-      <link>https://www.themoviedb.org/movie/1376400</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1376400|2026-12-22|disc</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 22/12] Hope</title>
-      <link>https://www.themoviedb.org/movie/1058424</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1058424|2026-12-22|disc</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Hypomania</title>
-      <link>https://www.themoviedb.org/movie/1685867</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1685867|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Jimmy</title>
-      <link>https://www.themoviedb.org/movie/1241478</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1241478|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Jump Scare</title>
-      <link>https://www.themoviedb.org/movie/1560615</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1560615|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Louis I., King of the Sheep</title>
-      <link>https://www.themoviedb.org/movie/927064</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/927064|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Magic Hour</title>
-      <link>https://www.themoviedb.org/movie/1421542</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1421542|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Oz Pearlman: Magic of the Mind</title>
-      <link>https://www.themoviedb.org/movie/1888314</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888314|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Shrimp Toast</title>
-      <link>https://www.themoviedb.org/movie/1816197</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1816197|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] Smile For The Camera</title>
-      <link>https://www.themoviedb.org/movie/1881294</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1881294|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 22/12] The Cat in the Hat</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1117898|2026-12-22|digital</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 22/12] The Greatest Showdown</title>
-      <link>https://www.themoviedb.org/movie/1726370</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1726370|2026-12-22|cinema</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 22/12] The Jinkx And Dela Holiday Show 2026</title>
-      <link>https://www.themoviedb.org/movie/1885561</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1885561|2026-12-22|cinema</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · BBC iPlayer · 22/12] The Secret Diary of Adrian Mole Aged 13¾ Season 1</title>
-      <link>https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34|2026-12-22|BBC iPlayer</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 23/12] Best Of Joy: Chapter 2 - History</title>
       <link>https://www.themoviedb.org/movie/1482879</link>
@@ -235,6 +123,13 @@
       <title>&gt;&gt; [Movie · digital · 24/12] Los Vaqueros</title>
       <link>https://www.themoviedb.org/movie/1305546</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1305546|2026-12-24|digital</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 24/12] More Than Words</title>
+      <link>https://www.themoviedb.org/movie/1858911</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1858911|2026-12-24|digital</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -361,6 +256,13 @@
       <title>&gt;&gt; [Movie · cinema · 25/12] Coward</title>
       <link>https://www.themoviedb.org/movie/1437981</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1437981|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Dream Man</title>
+      <link>https://www.themoviedb.org/movie/1884438</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1884438|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -533,6 +435,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 25/12] Game for Peace Season 3</title>
+      <link>https://www.tvmaze.com/shows/82204/game-for-peace</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/82204/game-for-peace|2026-12-25|Tencent QQ</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · HBO Max · 25/12] Harry Potter Season 1</title>
       <link>https://www.tvmaze.com/shows/68803/harry-potter</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/68803/harry-potter|2026-12-25|HBO Max</guid>
@@ -684,6 +593,90 @@
       <link>https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders|2026-12-28|Prime Video</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] Blockhead</title>
+      <link>https://www.themoviedb.org/movie/1497128</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1497128|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] Digger</title>
+      <link>https://www.themoviedb.org/movie/1248832</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1248832|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] Ebenezer</title>
+      <link>https://www.themoviedb.org/movie/1567605</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1567605|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] Focker In-Law</title>
+      <link>https://www.themoviedb.org/movie/1400336</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1400336|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 29/12] Other Mommy</title>
+      <link>https://www.themoviedb.org/movie/1400837</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1400837|2026-12-29|disc</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 29/12] Resident Evil</title>
+      <link>https://www.themoviedb.org/movie/1423191</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1423191|2026-12-29|disc</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] The Hunger Games: Sunrise on the Reaping</title>
+      <link>https://www.themoviedb.org/movie/1300968</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1300968|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 29/12] The Sisterhood of Peter Tork's Pants: Kansas Bowling and Parker Love Bowling on the Third Saturday in October Part V</title>
+      <link>https://www.themoviedb.org/movie/1848073</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1848073|2026-12-29|disc</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] The Stolen Tape</title>
+      <link>https://www.themoviedb.org/movie/1624314</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1624314|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 29/12] They're Here</title>
+      <link>https://www.themoviedb.org/movie/1736525</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1736525|2026-12-29|digital</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Angel Studios · 29/12] Quitters Season 1</title>
+      <link>https://www.tvmaze.com/shows/96460/quitters</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96460/quitters|2026-12-29|Angel Studios</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 29/12] The Double Life of Charles Dickens Season 1</title>
+      <link>https://www.tvmaze.com/shows/96621/the-double-life-of-charles-dickens</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96621/the-double-life-of-charles-dickens|2026-12-29|BBC iPlayer</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
