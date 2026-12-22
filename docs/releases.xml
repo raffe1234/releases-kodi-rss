@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:23:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:59:04 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 22/12] Club Kid</title>
@@ -36,6 +36,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Hypomania</title>
+      <link>https://www.themoviedb.org/movie/1685867</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1685867|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 22/12] Jimmy</title>
       <link>https://www.themoviedb.org/movie/1241478</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1241478|2026-12-22|digital</guid>
@@ -53,6 +60,20 @@
       <title>&gt;&gt; [Movie · digital · 22/12] Louis I., King of the Sheep</title>
       <link>https://www.themoviedb.org/movie/927064</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/927064|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Magic Hour</title>
+      <link>https://www.themoviedb.org/movie/1421542</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1421542|2026-12-22|digital</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 22/12] Oz Pearlman: Magic of the Mind</title>
+      <link>https://www.themoviedb.org/movie/1888314</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888314|2026-12-22|digital</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -134,6 +155,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 23/12] The Voice of an Angel</title>
+      <link>https://www.themoviedb.org/movie/1888288</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888288|2026-12-23|digital</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 23/12] The Voice Still Carries: The Aimee Mann Story</title>
       <link>https://www.themoviedb.org/movie/1800399</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1800399|2026-12-23|digital</guid>
@@ -211,13 +239,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] More Than Words</title>
-      <link>https://www.themoviedb.org/movie/1858911</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1858911|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · digital · 24/12] Paint</title>
       <link>https://www.themoviedb.org/movie/1882881</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1882881|2026-12-24|digital</guid>
@@ -270,6 +291,13 @@
       <title>&gt;&gt; [TV series · Netflix · 24/12] Emily in Paris Season 6</title>
       <link>https://www.tvmaze.com/shows/41632/emily-in-paris</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/41632/emily-in-paris|2026-12-24|Netflix</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · GagaOOLala · 24/12] One's Way Home Season 1</title>
+      <link>https://www.tvmaze.com/shows/96698/ones-way-home</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96698/ones-way-home|2026-12-24|GagaOOLala</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -337,9 +365,9 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 25/12] Dream Man</title>
-      <link>https://www.themoviedb.org/movie/1884438</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1884438|2026-12-25|digital</guid>
+      <title>&gt;&gt; [Movie · digital · 25/12] Drop the Act</title>
+      <link>https://www.themoviedb.org/movie/1888230</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888230|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -403,6 +431,13 @@
       <title>&gt;&gt; [Movie · cinema · 25/12] Mr. Irrelevant</title>
       <link>https://www.themoviedb.org/movie/1372443</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1372443|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 25/12] Nutmeg &amp; Mistletoe</title>
+      <link>https://www.themoviedb.org/movie/1634124</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1634124|2026-12-25|cinema</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -508,6 +543,13 @@
       <title>&gt;&gt; [TV series · WheelHouse TV · 25/12] Knight Rider: Declassified Season 1</title>
       <link>https://www.tvmaze.com/shows/92081/knight-rider-declassified</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/92081/knight-rider-declassified|2026-12-25|WheelHouse TV</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · TV4 · 25/12] Morden i Sandhamn Season 12</title>
+      <link>https://www.tvmaze.com/shows/5766/morden-i-sandhamn</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/5766/morden-i-sandhamn|2026-12-25|TV4</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
