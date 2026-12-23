@@ -5,12 +5,40 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:53:24 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 23/12] Best Of Joy: Chapter 2 - History</title>
       <link>https://www.themoviedb.org/movie/1482879</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1482879|2026-12-23|digital</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 23/12] Eyes of the Mechanical Man</title>
+      <link>https://www.themoviedb.org/movie/1889032</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889032|2026-12-23|digital</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 23/12] King</title>
+      <link>https://www.themoviedb.org/movie/1145110</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1145110|2026-12-23|cinema</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 23/12] Path of Titans 4 - DUCK DYNASTY</title>
+      <link>https://www.themoviedb.org/movie/1741953</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1741953|2026-12-23|digital</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 23/12] Picture Me</title>
+      <link>https://www.themoviedb.org/movie/1880822</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1880822|2026-12-23|digital</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -109,13 +137,6 @@
       <title>&gt;&gt; [Movie · digital · 24/12] Gabriel Iglesias: Lone Star Fluffy</title>
       <link>https://www.themoviedb.org/movie/1837248</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1837248|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 24/12] King</title>
-      <link>https://www.themoviedb.org/movie/1145110</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1145110|2026-12-24|cinema</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -232,13 +253,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 25/12] A Very Merr-HEE Christmas: A HEE Christmas Special</title>
-      <link>https://www.themoviedb.org/movie/1887596</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887596|2026-12-25|digital</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · cinema · 25/12] Artificial</title>
       <link>https://www.themoviedb.org/movie/1492198</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1492198|2026-12-25|cinema</guid>
@@ -305,6 +319,13 @@
       <title>&gt;&gt; [Movie · digital · 25/12] High Noon</title>
       <link>https://www.themoviedb.org/movie/1883667</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1883667|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] I Haaate the Holidays</title>
+      <link>https://www.themoviedb.org/movie/1888858</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888858|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -456,6 +477,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · GagaOOLala · 25/12] Love Warriors Season 1</title>
+      <link>https://www.tvmaze.com/shows/94023/love-warriors</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/94023/love-warriors|2026-12-25|GagaOOLala</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · TV4 · 25/12] Morden i Sandhamn Season 12</title>
       <link>https://www.tvmaze.com/shows/5766/morden-i-sandhamn</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/5766/morden-i-sandhamn|2026-12-25|TV4</guid>
@@ -466,6 +494,13 @@
       <title>&gt;&gt; [Movie · digital · 26/12] Cafuné</title>
       <link>https://www.themoviedb.org/movie/1729052</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1729052|2026-12-26|digital</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 26/12] Mad Love</title>
+      <link>https://www.themoviedb.org/movie/1888992</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888992|2026-12-26|digital</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
