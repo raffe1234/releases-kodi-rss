@@ -5,106 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:53:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:44:23 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] Best Of Joy: Chapter 2 - History</title>
-      <link>https://www.themoviedb.org/movie/1482879</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1482879|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] Eyes of the Mechanical Man</title>
-      <link>https://www.themoviedb.org/movie/1889032</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889032|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 23/12] King</title>
-      <link>https://www.themoviedb.org/movie/1145110</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1145110|2026-12-23|cinema</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] Path of Titans 4 - DUCK DYNASTY</title>
-      <link>https://www.themoviedb.org/movie/1741953</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1741953|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] Picture Me</title>
-      <link>https://www.themoviedb.org/movie/1880822</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1880822|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] Revenge</title>
-      <link>https://www.themoviedb.org/movie/1620334</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1620334|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] Sigma Males</title>
-      <link>https://www.themoviedb.org/movie/1677491</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1677491|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 23/12] The Angry Birds Movie 3</title>
-      <link>https://www.themoviedb.org/movie/1300926</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1300926|2026-12-23|cinema</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH</title>
-      <link>https://www.themoviedb.org/movie/1457866</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1457866|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] The Voice of an Angel</title>
-      <link>https://www.themoviedb.org/movie/1888288</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1888288|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 23/12] The Voice Still Carries: The Aimee Mann Story</title>
-      <link>https://www.themoviedb.org/movie/1800399</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1800399|2026-12-23|digital</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Disney+ · 23/12] Disney Twisted-Wonderland: The Animation Season 2</title>
-      <link>https://www.tvmaze.com/shows/78625/disney-twisted-wonderland-the-animation</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/78625/disney-twisted-wonderland-the-animation|2026-12-23|Disney+</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · VGTV · 23/12] Ikke lov å le på julaften Season 1</title>
-      <link>https://www.tvmaze.com/shows/96671/ikke-lov-a-le-pa-julaften</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96671/ikke-lov-a-le-pa-julaften|2026-12-23|VGTV</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · AbemaTV · 23/12] Metropolitan Police Department Narcotics Control Division MOGURA Season 2</title>
-      <link>https://www.tvmaze.com/shows/96177/metropolitan-police-department-narcotics-control-division-mogura</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96177/metropolitan-police-department-narcotics-control-division-mogura|2026-12-23|AbemaTV</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 24/12] A GRCmas Carol</title>
       <link>https://www.themoviedb.org/movie/1761463</link>
@@ -137,6 +39,13 @@
       <title>&gt;&gt; [Movie · digital · 24/12] Gabriel Iglesias: Lone Star Fluffy</title>
       <link>https://www.themoviedb.org/movie/1837248</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1837248|2026-12-24|digital</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 24/12] It's a Very Merry Lukemas</title>
+      <link>https://www.themoviedb.org/movie/1889372</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889372|2026-12-24|digital</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -190,11 +99,11 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Untitled Iyah Gratas Archival Found Footage Film</title>
-      <link>https://www.themoviedb.org/movie/1873883</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1873883|2026-12-24|digital</guid>
+      <title>&gt;&gt; [TV series · Mango TV · 24/12] All I Hear Is You Season 1</title>
+      <link>https://www.tvmaze.com/shows/62459/all-i-hear-is-you</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/62459/all-i-hear-is-you|2026-12-24|Mango TV</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
+      <description>Source: TVmaze</description>
     </item>
     <item>
       <title>&gt;&gt; [TV series · GagaOOLala · 24/12] Decade of Devotion Season 1</title>
@@ -221,6 +130,13 @@
       <title>&gt;&gt; [TV series · Youku · 24/12] Purple Dahlia Season 1</title>
       <link>https://www.tvmaze.com/shows/84919/purple-dahlia</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/84919/purple-dahlia|2026-12-24|Youku</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · iQIYI · 24/12] The Great Nobody Season 2</title>
+      <link>https://www.tvmaze.com/shows/74264/the-great-nobody</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/74264/the-great-nobody|2026-12-24|iQIYI</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -253,6 +169,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] A Very Merr-HEE Christmas: A HEE Christmas Special</title>
+      <link>https://www.themoviedb.org/movie/1887596</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887596|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 25/12] Artificial</title>
       <link>https://www.themoviedb.org/movie/1492198</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1492198|2026-12-25|cinema</guid>
@@ -263,6 +186,13 @@
       <title>&gt;&gt; [Movie · cinema · 25/12] Bye Ol' Dentistry: Heal the Whole</title>
       <link>https://www.themoviedb.org/movie/1826016</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1826016|2026-12-25|cinema</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Chronovisor</title>
+      <link>https://www.themoviedb.org/movie/1599181</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1599181|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -291,6 +221,13 @@
       <title>&gt;&gt; [Movie · digital · 25/12] Fatherland</title>
       <link>https://www.themoviedb.org/movie/1437696</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1437696|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Fire At Will</title>
+      <link>https://www.themoviedb.org/movie/1469415</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1469415|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -617,6 +554,20 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] Remembering Clint Eastwood: An Entertainment Tonight Special</title>
+      <link>https://www.themoviedb.org/movie/1889414</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889414|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] The Hunger Games: Sunrise on the Reaping</title>
+      <link>https://www.themoviedb.org/movie/1300968</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1300968|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · TV 2 Play · 28/12] Alle Elsker David Season 8</title>
       <link>https://www.tvmaze.com/shows/54476/alle-elsker-david</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/54476/alle-elsker-david|2026-12-28|TV 2 Play</guid>
@@ -673,13 +624,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] The Hunger Games: Sunrise on the Reaping</title>
-      <link>https://www.themoviedb.org/movie/1300968</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1300968|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · disc · 29/12] The Sisterhood of Peter Tork's Pants: Kansas Bowling and Parker Love Bowling on the Third Saturday in October Part V</title>
       <link>https://www.themoviedb.org/movie/1848073</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1848073|2026-12-29|disc</guid>
@@ -701,6 +645,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 29/12] Combined Arms Season 1</title>
+      <link>https://www.tvmaze.com/shows/76822/combined-arms</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76822/combined-arms|2026-12-29|Tencent QQ</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Angel Studios · 29/12] Quitters Season 1</title>
       <link>https://www.tvmaze.com/shows/96460/quitters</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96460/quitters|2026-12-29|Angel Studios</guid>
@@ -712,6 +663,62 @@
       <link>https://www.tvmaze.com/shows/96621/the-double-life-of-charles-dickens</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96621/the-double-life-of-charles-dickens|2026-12-29|BBC iPlayer</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 30/12] Apophis 2029</title>
+      <link>https://www.themoviedb.org/movie/1286030</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1286030|2026-12-30|cinema</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 30/12] Drury Lane</title>
+      <link>https://www.themoviedb.org/movie/1780420</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1780420|2026-12-30|digital</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 30/12] Look Back</title>
+      <link>https://www.themoviedb.org/movie/1591675</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1591675|2026-12-30|cinema</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 30/12] Narayan Pustika 2 - Endless</title>
+      <link>https://www.themoviedb.org/movie/951687</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/951687|2026-12-30|cinema</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 30/12] Sisters</title>
+      <link>https://www.themoviedb.org/movie/1802863</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1802863|2026-12-30|cinema</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 30/12] Unknown Presence</title>
+      <link>https://www.themoviedb.org/movie/1845503</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1845503|2026-12-30|digital</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · TVING · 30/12] Park Hanhoo's Manager Season 1</title>
+      <link>https://www.tvmaze.com/shows/96627/park-hanhoos-manager</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96627/park-hanhoos-manager|2026-12-30|TVING</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 30/12] The Later Daters Season 2</title>
+      <link>https://www.tvmaze.com/shows/80841/the-later-daters</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/80841/the-later-daters|2026-12-30|Netflix</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
