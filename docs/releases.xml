@@ -5,182 +5,14 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:50:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:27:20 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
-      <title>&gt;&gt; [Movie · cinema · 24/12] A GRCmas Carol</title>
-      <link>https://www.themoviedb.org/movie/1761463</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1761463|2026-12-24|cinema</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <title>&gt;&gt; [Movie · digital · 25/12] "Wonderful"</title>
+      <link>https://www.themoviedb.org/movie/1817756</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1817756|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Adhure Hum Adhure Tum</title>
-      <link>https://www.themoviedb.org/movie/1395907</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1395907|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 24/12] Dada</title>
-      <link>https://www.themoviedb.org/movie/1494621</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1494621|2026-12-24|cinema</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Faithless</title>
-      <link>https://www.themoviedb.org/movie/1720187</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1720187|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Gabriel Iglesias: Lone Star Fluffy</title>
-      <link>https://www.themoviedb.org/movie/1837248</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1837248|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] It's a Very Merry Lukemas</title>
-      <link>https://www.themoviedb.org/movie/1889372</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889372|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Los Vaqueros</title>
-      <link>https://www.themoviedb.org/movie/1305546</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1305546|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] More Than Words</title>
-      <link>https://www.themoviedb.org/movie/1858911</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1858911|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Paint</title>
-      <link>https://www.themoviedb.org/movie/1882881</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1882881|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] Poppy McCorn in "Just a Movie"</title>
-      <link>https://www.themoviedb.org/movie/1795956</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1795956|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] ROSALÍA: The LUX TOUR - Live from Miami</title>
-      <link>https://www.themoviedb.org/movie/1879724</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1879724|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] She Said What?</title>
-      <link>https://www.themoviedb.org/movie/1887414</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1887414|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 24/12] The Desperate</title>
-      <link>https://www.themoviedb.org/movie/1644513</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1644513|2026-12-24|digital</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Mango TV · 24/12] All I Hear Is You Season 1</title>
-      <link>https://www.tvmaze.com/shows/62459/all-i-hear-is-you</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/62459/all-i-hear-is-you|2026-12-24|Mango TV</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · GagaOOLala · 24/12] Decade of Devotion Season 1</title>
-      <link>https://www.tvmaze.com/shows/96628/decade-of-devotion</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96628/decade-of-devotion|2026-12-24|GagaOOLala</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 24/12] Di Xin Nan Cang Season 1</title>
-      <link>https://www.tvmaze.com/shows/94630/di-xin-nan-cang</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/94630/di-xin-nan-cang|2026-12-24|Tencent QQ</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 24/12] Emily in Paris Season 6</title>
-      <link>https://www.tvmaze.com/shows/41632/emily-in-paris</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/41632/emily-in-paris|2026-12-24|Netflix</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · GagaOOLala · 24/12] One's Way Home Season 1</title>
-      <link>https://www.tvmaze.com/shows/96698/ones-way-home</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96698/ones-way-home|2026-12-24|GagaOOLala</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Youku · 24/12] Purple Dahlia Season 1</title>
-      <link>https://www.tvmaze.com/shows/84919/purple-dahlia</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/84919/purple-dahlia|2026-12-24|Youku</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · iQIYI · 24/12] The Great Nobody Season 2</title>
-      <link>https://www.tvmaze.com/shows/74264/the-great-nobody</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/74264/the-great-nobody|2026-12-24|iQIYI</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · SVT Play · 24/12] Tunna blå linjen Season 4</title>
-      <link>https://www.tvmaze.com/shows/52786/tunna-bla-linjen</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/52786/tunna-bla-linjen|2026-12-24|SVT Play</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 24/12] Us in Wonderland Season 1</title>
-      <link>https://www.tvmaze.com/shows/86085/us-in-wonderland</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/86085/us-in-wonderland|2026-12-24|Tencent QQ</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · tabii · 24/12] Çırak Season 2</title>
-      <link>https://www.tvmaze.com/shows/83944/cirak</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/83944/cirak|2026-12-24|tabii</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · КиноПоиск · 24/12] Красная Поляна Season 2</title>
-      <link>https://www.tvmaze.com/shows/78978/krasnaa-polana</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/78978/krasnaa-polana|2026-12-24|КиноПоиск</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Start · 24/12] Лиля Season 1</title>
-      <link>https://www.tvmaze.com/shows/92004/lila</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/92004/lila|2026-12-24|Start</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 25/12] A GRCmas Carol</title>
@@ -435,6 +267,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · NRK TV · 25/12] Jens i Patagonia Season 1</title>
+      <link>https://www.tvmaze.com/shows/96756/jens-i-patagonia</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96756/jens-i-patagonia|2026-12-25|NRK TV</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · WheelHouse TV · 25/12] Knight Rider: Declassified Season 1</title>
       <link>https://www.tvmaze.com/shows/92081/knight-rider-declassified</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/92081/knight-rider-declassified|2026-12-25|WheelHouse TV</guid>
@@ -452,6 +291,13 @@
       <title>&gt;&gt; [TV series · TV4 · 25/12] Morden i Sandhamn Season 12</title>
       <link>https://www.tvmaze.com/shows/5766/morden-i-sandhamn</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/5766/morden-i-sandhamn|2026-12-25|TV4</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · SVT Play · 25/12] Tunna blå linjen Season 4</title>
+      <link>https://www.tvmaze.com/shows/52786/tunna-bla-linjen</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/52786/tunna-bla-linjen|2026-12-25|SVT Play</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -596,6 +442,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 28/12] Starlight One</title>
+      <link>https://www.themoviedb.org/movie/1889941</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889941|2026-12-28|digital</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 28/12] The Hunger Games: Sunrise on the Reaping</title>
       <link>https://www.themoviedb.org/movie/1300968</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1300968|2026-12-28|digital</guid>
@@ -613,6 +466,13 @@
       <title>&gt;&gt; [TV series · Prime Video · 28/12] One Night in Idaho: The College Murders Season 2</title>
       <link>https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders|2026-12-28|Prime Video</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Mango TV · 28/12] Whispers of Time Season 1</title>
+      <link>https://www.tvmaze.com/shows/76630/whispers-of-time</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76630/whispers-of-time|2026-12-28|Mango TV</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -761,6 +621,76 @@
       <link>https://www.tvmaze.com/shows/80841/the-later-daters</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/80841/the-later-daters|2026-12-30|Netflix</guid>
       <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 31/12] 3xHelô</title>
+      <link>https://www.themoviedb.org/movie/1443069</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1443069|2026-12-31|cinema</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 31/12] Bone Singer</title>
+      <link>https://www.themoviedb.org/movie/1753579</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1753579|2026-12-31|digital</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 31/12] Deathsman</title>
+      <link>https://www.themoviedb.org/movie/1612283</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1612283|2026-12-31|digital</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 31/12] Limerence</title>
+      <link>https://www.themoviedb.org/movie/1702398</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1702398|2026-12-31|cinema</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 31/12] New Times</title>
+      <link>https://www.themoviedb.org/movie/1723238</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1723238|2026-12-31|digital</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 31/12] The Selling Stage</title>
+      <link>https://www.themoviedb.org/movie/1673392</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1673392|2026-12-31|cinema</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 31/12] Wings</title>
+      <link>https://www.themoviedb.org/movie/1652994</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1652994|2026-12-31|digital</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC · 31/12] Dick Clark's New Year's Rockin' Eve with Ryan Seacrest Season 2026</title>
+      <link>https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest|2026-12-31|ABC</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Paramount+ · 31/12] The Day Season 1</title>
+      <link>https://www.tvmaze.com/shows/91281/the-day</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/91281/the-day|2026-12-31|Paramount+</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Youku · 31/12] We Live in Nanjing Season 1</title>
+      <link>https://www.tvmaze.com/shows/78074/we-live-in-nanjing</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/78074/we-live-in-nanjing|2026-12-31|Youku</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
