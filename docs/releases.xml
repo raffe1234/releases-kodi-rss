@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:44:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:50:15 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · cinema · 24/12] A GRCmas Carol</title>
@@ -113,6 +113,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 24/12] Di Xin Nan Cang Season 1</title>
+      <link>https://www.tvmaze.com/shows/94630/di-xin-nan-cang</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/94630/di-xin-nan-cang|2026-12-24|Tencent QQ</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Netflix · 24/12] Emily in Paris Season 6</title>
       <link>https://www.tvmaze.com/shows/41632/emily-in-paris</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/41632/emily-in-paris|2026-12-24|Netflix</guid>
@@ -141,9 +148,23 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · SVT Play · 24/12] Tunna blå linjen Season 4</title>
+      <link>https://www.tvmaze.com/shows/52786/tunna-bla-linjen</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/52786/tunna-bla-linjen|2026-12-24|SVT Play</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Tencent QQ · 24/12] Us in Wonderland Season 1</title>
       <link>https://www.tvmaze.com/shows/86085/us-in-wonderland</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/86085/us-in-wonderland|2026-12-24|Tencent QQ</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · tabii · 24/12] Çırak Season 2</title>
+      <link>https://www.tvmaze.com/shows/83944/cirak</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/83944/cirak|2026-12-24|tabii</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -312,6 +333,13 @@
       <title>&gt;&gt; [Movie · digital · 25/12] PRACTICE</title>
       <link>https://www.themoviedb.org/movie/1814007</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1814007|2026-12-25|digital</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 25/12] Quarter-Speed</title>
+      <link>https://www.themoviedb.org/movie/1889676</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889676|2026-12-25|digital</guid>
       <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -505,6 +533,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 27/12] Kamen Rider ZEZTZ: Farewell Mission</title>
+      <link>https://www.themoviedb.org/movie/1659696</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1659696|2026-12-27|digital</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 27/12] KITTY, KITTY!</title>
       <link>https://www.themoviedb.org/movie/1790452</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1790452|2026-12-27|cinema</guid>
@@ -578,6 +613,13 @@
       <title>&gt;&gt; [TV series · Prime Video · 28/12] One Night in Idaho: The College Murders Season 2</title>
       <link>https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders|2026-12-28|Prime Video</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Premier · 28/12] Грабитель Season 1</title>
+      <link>https://www.tvmaze.com/shows/96754/grabitel</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96754/grabitel|2026-12-28|Premier</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
