@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:26:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:10:05 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · digital · 26/12] Cafuné</title>
@@ -36,7 +36,7 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 26/12] The Trust</title>
+      <title>&gt;&gt; [Movie · digital · 26/12] The King's Trust</title>
       <link>https://www.themoviedb.org/movie/1843733</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1843733|2026-12-26|digital</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
@@ -71,9 +71,23 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · iQIYI · 26/12] Strange Tales: Yingning's Smile Season 1</title>
+      <link>https://www.tvmaze.com/shows/96718/strange-tales-yingnings-smile</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96718/strange-tales-yingnings-smile|2026-12-26|iQIYI</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Okko · 26/12] Манюня. Детство Ба Season 2</title>
       <link>https://www.tvmaze.com/shows/88870/manuna-detstvo-ba</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/88870/manuna-detstvo-ba|2026-12-26|Okko</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · КиноПоиск · 26/12] Триггер Season 4</title>
+      <link>https://www.tvmaze.com/shows/46183/trigger</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/46183/trigger|2026-12-26|КиноПоиск</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -323,13 +337,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 30/12] Unknown Presence</title>
-      <link>https://www.themoviedb.org/movie/1845503</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1845503|2026-12-30|digital</guid>
-      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [TV series · TVING · 30/12] Park Hanhoo's Manager Season 1</title>
       <link>https://www.tvmaze.com/shows/96627/park-hanhoos-manager</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96627/park-hanhoos-manager|2026-12-30|TVING</guid>
@@ -571,6 +578,13 @@
       <title>&gt;&gt; [Movie · digital · 1/1] Sorry, We're Open</title>
       <link>https://www.themoviedb.org/movie/1793972</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1793972|2027-01-01|digital</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] TEENAGE YEARS</title>
+      <link>https://www.themoviedb.org/movie/1796599</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1796599|2027-01-01|digital</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
