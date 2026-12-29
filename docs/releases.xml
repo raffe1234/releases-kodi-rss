@@ -5,85 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:47:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:24:04 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] Clowns</title>
-      <link>https://www.themoviedb.org/movie/1833576</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1833576|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] Dolphins: My Close Encounters</title>
-      <link>https://www.themoviedb.org/movie/1766439</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1766439|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] Fairy Rort</title>
-      <link>https://www.themoviedb.org/movie/1882998</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1882998|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] I'm on Observation Duty</title>
-      <link>https://www.themoviedb.org/movie/1881311</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1881311|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] Remembering Clint Eastwood: An Entertainment Tonight Special</title>
-      <link>https://www.themoviedb.org/movie/1889414</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889414|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] Starlight One</title>
-      <link>https://www.themoviedb.org/movie/1889941</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889941|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 28/12] The Hunger Games: Sunrise on the Reaping</title>
-      <link>https://www.themoviedb.org/movie/1300968</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1300968|2026-12-28|digital</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · TV 2 Play · 28/12] Alle Elsker David Season 8</title>
-      <link>https://www.tvmaze.com/shows/54476/alle-elsker-david</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/54476/alle-elsker-david|2026-12-28|TV 2 Play</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Prime Video · 28/12] One Night in Idaho: The College Murders Season 2</title>
-      <link>https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders|2026-12-28|Prime Video</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Mango TV · 28/12] Whispers of Time Season 1</title>
-      <link>https://www.tvmaze.com/shows/76630/whispers-of-time</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/76630/whispers-of-time|2026-12-28|Mango TV</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Premier · 28/12] Грабитель Season 1</title>
-      <link>https://www.tvmaze.com/shows/96754/grabitel</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96754/grabitel|2026-12-28|Premier</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 29/12] A Philistine in Queens</title>
       <link>https://www.themoviedb.org/movie/1298260</link>
@@ -218,6 +141,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 30/12] Small Favors</title>
+      <link>https://www.themoviedb.org/movie/1892260</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1892260|2026-12-30|digital</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 30/12] U/C/B/1</title>
       <link>https://www.themoviedb.org/movie/1891490</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1891490|2026-12-30|cinema</guid>
@@ -281,6 +211,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · cinema · 31/12] The Glass Conservatory</title>
+      <link>https://www.themoviedb.org/movie/1892341</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1892341|2026-12-31|cinema</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 31/12] The Selling Stage</title>
       <link>https://www.themoviedb.org/movie/1673392</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1673392|2026-12-31|cinema</guid>
@@ -321,6 +258,13 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/78074/we-live-in-nanjing|2026-12-31|Youku</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 1/1] ACT III</title>
+      <link>https://www.themoviedb.org/movie/1892517</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1892517|2027-01-01|cinema</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 1/1] All Legs</title>
@@ -473,6 +417,13 @@
       <title>&gt;&gt; [Movie · digital · 1/1] Sorry, We're Open</title>
       <link>https://www.themoviedb.org/movie/1793972</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1793972|2027-01-01|digital</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] TEENAGE YEARS</title>
+      <link>https://www.themoviedb.org/movie/1796599</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1796599|2027-01-01|digital</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -698,6 +649,90 @@
       <link>https://www.tvmaze.com/shows/42383/world-wonder-ring-stardom</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/42383/world-wonder-ring-stardom|2027-01-03|StardomWorld</guid>
       <pubDate>Sun, 03 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 4/1] Amongst The Trees</title>
+      <link>https://www.themoviedb.org/movie/1870678</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1870678|2027-01-04|digital</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 4/1] By Yourself</title>
+      <link>https://www.themoviedb.org/movie/1682296</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1682296|2027-01-04|digital</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 4/1] Laser Eye Dog</title>
+      <link>https://www.themoviedb.org/movie/1865969</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1865969|2027-01-04|cinema</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · TV 2 Play · 4/1] Norges dummeste sommerleir Season 1</title>
+      <link>https://www.tvmaze.com/shows/96432/norges-dummeste-sommerleir</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96432/norges-dummeste-sommerleir|2027-01-04|TV 2 Play</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · CBC Gem · 4/1] Saint-Pierre Season 3</title>
+      <link>https://www.tvmaze.com/shows/77304/saint-pierre</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/77304/saint-pierre|2027-01-04|CBC Gem</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ITVX · 4/1] Sam &amp; Pete: Dying to Look Good Season 1</title>
+      <link>https://www.tvmaze.com/shows/93596/sam-pete-dying-to-look-good</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/93596/sam-pete-dying-to-look-good|2027-01-04|ITVX</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Crunchyroll · 4/1] The Diary of a Middle-Aged Sage's Carefree Life in Another World Season 1</title>
+      <link>https://www.tvmaze.com/shows/96222/the-diary-of-a-middle-aged-sages-carefree-life-in-another-world</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96222/the-diary-of-a-middle-aged-sages-carefree-life-in-another-world|2027-01-04|Crunchyroll</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC One · 4/1] The Repair Shop on the Road Season 3</title>
+      <link>https://www.tvmaze.com/shows/82283/the-repair-shop-on-the-road</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/82283/the-repair-shop-on-the-road|2027-01-04|BBC One</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · CBS · 4/1] The Young and the Restless Season 2027</title>
+      <link>https://www.tvmaze.com/shows/4344/the-young-and-the-restless</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/4344/the-young-and-the-restless|2027-01-04|CBS</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Peacock · 4/1] Today 3rd Hour Season 2027</title>
+      <link>https://www.tvmaze.com/shows/72466/today-3rd-hour</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/72466/today-3rd-hour|2027-01-04|Peacock</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Wrestle Universe · 4/1] Tokyo Joshi Pro Wrestling Season 2027</title>
+      <link>https://www.tvmaze.com/shows/49740/tokyo-joshi-pro-wrestling</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/49740/tokyo-joshi-pro-wrestling|2027-01-04|Wrestle Universe</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 4/1] WWE Monday Night RAW Season 34</title>
+      <link>https://www.tvmaze.com/shows/802/wwe-monday-night-raw</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/802/wwe-monday-night-raw|2027-01-04|Netflix</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
