@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:37:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:07:41 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · cinema · 30/12] Apophis 2029</title>
@@ -246,13 +246,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 1/1] INFORMED ENGAGED</title>
-      <link>https://www.themoviedb.org/movie/1571460</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1571460|2027-01-01|digital</guid>
-      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · cinema · 1/1] Jean</title>
       <link>https://www.themoviedb.org/movie/1803661</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1803661|2027-01-01|cinema</guid>
@@ -309,13 +302,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · cinema · 1/1] Pendulum</title>
-      <link>https://www.themoviedb.org/movie/1380163</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1380163|2027-01-01|cinema</guid>
-      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · cinema · 1/1] Rocky Wake</title>
       <link>https://www.themoviedb.org/movie/1505506</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1505506|2027-01-01|cinema</guid>
@@ -368,13 +354,6 @@
       <title>&gt;&gt; [Movie · digital · 1/1] The Dark Domain: Mickey-vs-Winnie</title>
       <link>https://www.themoviedb.org/movie/1283492</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1283492|2027-01-01|digital</guid>
-      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 1/1] The Old Dominion Anatomy</title>
-      <link>https://www.themoviedb.org/movie/1889795</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889795|2027-01-01|digital</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -701,6 +680,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Above the Below</title>
+      <link>https://www.themoviedb.org/movie/1198746</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1198746|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 5/1] Death Border</title>
       <link>https://www.themoviedb.org/movie/1857573</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1857573|2027-01-05|digital</guid>
@@ -750,9 +736,9 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 5/1] The Caged</title>
-      <link>https://www.themoviedb.org/movie/1526383</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1526383|2027-01-05|digital</guid>
+      <title>&gt;&gt; [Movie · digital · 5/1] Wild Horse Nine</title>
+      <link>https://www.themoviedb.org/movie/891621</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/891621|2027-01-05|digital</guid>
       <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
