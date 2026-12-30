@@ -5,113 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:37:04 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] A Philistine in Queens</title>
-      <link>https://www.themoviedb.org/movie/1298260</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1298260|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] Blockhead</title>
-      <link>https://www.themoviedb.org/movie/1497128</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1497128|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] Digger</title>
-      <link>https://www.themoviedb.org/movie/1248832</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1248832|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] Ebenezer</title>
-      <link>https://www.themoviedb.org/movie/1567605</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1567605|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] Focker In-Law</title>
-      <link>https://www.themoviedb.org/movie/1400336</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1400336|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 29/12] Other Mommy</title>
-      <link>https://www.themoviedb.org/movie/1400837</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1400837|2026-12-29|disc</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 29/12] Resident Evil</title>
-      <link>https://www.themoviedb.org/movie/1423191</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1423191|2026-12-29|disc</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 29/12] The Informer</title>
-      <link>https://www.themoviedb.org/movie/43896</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/43896|2026-12-29|disc</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 29/12] The Sisterhood of Peter Tork's Pants: Kansas Bowling and Parker Love Bowling on the Third Saturday in October Part V</title>
-      <link>https://www.themoviedb.org/movie/1848073</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1848073|2026-12-29|disc</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] The Stolen Tape</title>
-      <link>https://www.themoviedb.org/movie/1624314</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1624314|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 29/12] They're Here</title>
-      <link>https://www.themoviedb.org/movie/1736525</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1736525|2026-12-29|digital</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Tencent QQ · 29/12] Combined Arms Season 1</title>
-      <link>https://www.tvmaze.com/shows/76822/combined-arms</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/76822/combined-arms|2026-12-29|Tencent QQ</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Netflix · 29/12] High Korea: 약한 사람들 Season 1</title>
-      <link>https://www.tvmaze.com/shows/96803/high-korea-yaghan-salamdeul</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96803/high-korea-yaghan-salamdeul|2026-12-29|Netflix</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Angel Studios · 29/12] Quitters Season 1</title>
-      <link>https://www.tvmaze.com/shows/96460/quitters</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96460/quitters|2026-12-29|Angel Studios</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · BBC iPlayer · 29/12] The Double Life of Charles Dickens Season 1</title>
-      <link>https://www.tvmaze.com/shows/96621/the-double-life-of-charles-dickens</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96621/the-double-life-of-charles-dickens|2026-12-29|BBC iPlayer</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 30/12] Apophis 2029</title>
       <link>https://www.themoviedb.org/movie/1286030</link>
@@ -172,6 +67,20 @@
       <title>&gt;&gt; [TV series · Netflix · 30/12] The Later Daters Season 2</title>
       <link>https://www.tvmaze.com/shows/80841/the-later-daters</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/80841/the-later-daters|2026-12-30|Netflix</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Mango TV · 30/12] Ting Yin Season 1</title>
+      <link>https://www.tvmaze.com/shows/92342/ting-yin</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/92342/ting-yin|2026-12-30|Mango TV</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 30/12] Too Hot to Handle: Germany Season 3</title>
+      <link>https://www.tvmaze.com/shows/66627/too-hot-to-handle-germany</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/66627/too-hot-to-handle-germany|2026-12-30|Netflix</guid>
       <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -463,6 +372,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] The Old Dominion Anatomy</title>
+      <link>https://www.themoviedb.org/movie/1889795</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889795|2027-01-01|digital</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 1/1] The Planets: Death of a Suburban Family</title>
       <link>https://www.themoviedb.org/movie/1678548</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1678548|2027-01-01|digital</guid>
@@ -519,6 +435,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Netflix · 1/1] Cómo perderlo todo Season 1</title>
+      <link>https://www.tvmaze.com/shows/96815/como-perderlo-todo</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96815/como-perderlo-todo|2027-01-01|Netflix</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · Peacock · 1/1] Days of Our Lives Season 2027</title>
       <link>https://www.tvmaze.com/shows/812/days-of-our-lives</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/812/days-of-our-lives|2027-01-01|Peacock</guid>
@@ -557,6 +480,13 @@
       <title>&gt;&gt; [TV series · Netflix · 1/1] Mark Rober's SCHOOLED! Season 1</title>
       <link>https://www.tvmaze.com/shows/96267/mark-robers-schooled</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96267/mark-robers-schooled|2027-01-01|Netflix</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · NBC.com · 1/1] NBC News Daily Season 2027</title>
+      <link>https://www.tvmaze.com/shows/73192/nbc-news-daily</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/73192/nbc-news-daily|2027-01-01|NBC.com</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -659,7 +589,7 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
-      <title>&gt;&gt; [TV series · StardomWorld · 3/1] World Wonder Ring STARDOM Season 2028</title>
+      <title>&gt;&gt; [TV series · StardomWorld · 3/1] World Wonder Ring STARDOM Season 2027</title>
       <link>https://www.tvmaze.com/shows/42383/world-wonder-ring-stardom</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/42383/world-wonder-ring-stardom|2027-01-03|StardomWorld</guid>
       <pubDate>Sun, 03 Jan 2027 12:00:00 +0100</pubDate>
@@ -680,6 +610,20 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 4/1] Lost and Found in the Lakes Season 3</title>
+      <link>https://www.tvmaze.com/shows/72408/lost-and-found-in-the-lakes</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/72408/lost-and-found-in-the-lakes|2027-01-04|BBC iPlayer</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 4/1] Matt Baker: Life with Dogs Season 1</title>
+      <link>https://www.tvmaze.com/shows/96821/matt-baker-life-with-dogs</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96821/matt-baker-life-with-dogs|2027-01-04|BBC iPlayer</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · TV 2 Play · 4/1] Norges dummeste sommerleir Season 1</title>
       <link>https://www.tvmaze.com/shows/96432/norges-dummeste-sommerleir</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96432/norges-dummeste-sommerleir|2027-01-04|TV 2 Play</guid>
@@ -697,6 +641,13 @@
       <title>&gt;&gt; [TV series · ITVX · 4/1] Sam &amp; Pete: Dying to Look Good Season 1</title>
       <link>https://www.tvmaze.com/shows/93596/sam-pete-dying-to-look-good</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/93596/sam-pete-dying-to-look-good|2027-01-04|ITVX</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 4/1] Silent Witness Season 30</title>
+      <link>https://www.tvmaze.com/shows/938/silent-witness</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/938/silent-witness|2027-01-04|BBC iPlayer</guid>
       <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -740,6 +691,104 @@
       <link>https://www.tvmaze.com/shows/802/wwe-monday-night-raw</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/802/wwe-monday-night-raw|2027-01-04|Netflix</guid>
       <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] 3AM: HAUNTED PHONE NUMBER CHALLENGE! *REAL*</title>
+      <link>https://www.themoviedb.org/movie/1829259</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1829259|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Death Border</title>
+      <link>https://www.themoviedb.org/movie/1857573</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1857573|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 5/1] Full Moon Rising: The Charles Band Story</title>
+      <link>https://www.themoviedb.org/movie/1560850</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1560850|2027-01-05|cinema</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Identity</title>
+      <link>https://www.themoviedb.org/movie/586378</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/586378|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] NJPW New Year Dash !! 2027</title>
+      <link>https://www.themoviedb.org/movie/1862257</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1862257|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Our Body Electric</title>
+      <link>https://www.themoviedb.org/movie/1595123</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1595123|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Preppy Murder</title>
+      <link>https://www.themoviedb.org/movie/1882777</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1882777|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Swipe Right</title>
+      <link>https://www.themoviedb.org/movie/1889239</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889239|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] The Caged</title>
+      <link>https://www.themoviedb.org/movie/1526383</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1526383|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · CBC Gem · 5/1] Committed Season 1</title>
+      <link>https://www.tvmaze.com/shows/96534/committed</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96534/committed|2027-01-05|CBC Gem</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 5/1] Culinary Class Wars Season 3</title>
+      <link>https://www.tvmaze.com/shows/79067/culinary-class-wars</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/79067/culinary-class-wars|2027-01-05|Netflix</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC iview · 5/1] Dr Ann's Secret Lives Season 2</title>
+      <link>https://www.tvmaze.com/shows/85515/dr-anns-secret-lives</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/85515/dr-anns-secret-lives|2027-01-05|ABC iview</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC iview · 5/1] Dr Karl's How Things Work Season 3</title>
+      <link>https://www.tvmaze.com/shows/82035/dr-karls-how-things-work</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/82035/dr-karls-how-things-work|2027-01-05|ABC iview</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 5/1] Rick Stein's Australia Season 2</title>
+      <link>https://www.tvmaze.com/shows/89551/rick-steins-australia</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/89551/rick-steins-australia|2027-01-05|BBC iPlayer</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
