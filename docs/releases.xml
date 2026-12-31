@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:27:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:16:30 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · cinema · 31/12] 3xHelô</title>
@@ -32,6 +32,13 @@
       <title>&gt;&gt; [Movie · digital · 31/12] Deathsman</title>
       <link>https://www.themoviedb.org/movie/1612283</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1612283|2026-12-31|digital</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · disc · 31/12] DÈMONI 4: SEPRICOTO!</title>
+      <link>https://www.themoviedb.org/movie/1893896</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1893896|2026-12-31|disc</guid>
       <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -113,6 +120,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · VK Видео · 31/12] Большое шоу Season 22</title>
+      <link>https://www.tvmaze.com/shows/69668/bolsoe-sou</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/69668/bolsoe-sou|2026-12-31|VK Видео</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 1/1] ACT III</title>
       <link>https://www.themoviedb.org/movie/1892517</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1892517|2027-01-01|cinema</guid>
@@ -151,13 +165,6 @@
       <title>&gt;&gt; [Movie · disc · 1/1] Dead Soldier II</title>
       <link>https://www.themoviedb.org/movie/1730043</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1730043|2027-01-01|disc</guid>
-      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 1/1] Everything Is Not OK</title>
-      <link>https://www.themoviedb.org/movie/1807218</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1807218|2027-01-01|digital</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -477,6 +484,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 2/1] 414 Season 1</title>
+      <link>https://www.tvmaze.com/shows/96844/414</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96844/414|2027-01-02|Tencent QQ</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · ABC News Live · 2/1] ABC News Live Weekend Season 2027</title>
       <link>https://www.tvmaze.com/shows/78500/abc-news-live-weekend</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/78500/abc-news-live-weekend|2027-01-02|ABC News Live</guid>
@@ -687,16 +701,16 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 5/1] Swipe Right</title>
-      <link>https://www.themoviedb.org/movie/1889239</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889239|2027-01-05|digital</guid>
+      <title>&gt;&gt; [Movie · digital · 5/1] The Caged</title>
+      <link>https://www.themoviedb.org/movie/1526383</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1526383|2027-01-05|digital</guid>
       <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 5/1] The Caged</title>
-      <link>https://www.themoviedb.org/movie/1526383</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1526383|2027-01-05|digital</guid>
+      <title>&gt;&gt; [Movie · digital · 5/1] Violent Night 2</title>
+      <link>https://www.themoviedb.org/movie/1078446</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1078446|2027-01-05|digital</guid>
       <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
