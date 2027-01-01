@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:33:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:49:08 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · cinema · 1/1] ACT III</title>
@@ -148,6 +148,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · cinema · 1/1] Pendulum</title>
+      <link>https://www.themoviedb.org/movie/1380163</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1380163|2027-01-01|cinema</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · cinema · 1/1] Rocky Wake</title>
       <link>https://www.themoviedb.org/movie/1505506</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1505506|2027-01-01|cinema</guid>
@@ -197,6 +204,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] The Leaves Know</title>
+      <link>https://www.themoviedb.org/movie/1894646</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1894646|2027-01-01|digital</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 1/1] The Old Dominion Anatomy</title>
       <link>https://www.themoviedb.org/movie/1889795</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1889795|2027-01-01|digital</guid>
@@ -228,6 +242,13 @@
       <title>&gt;&gt; [Movie · cinema · 1/1] UK Holiday</title>
       <link>https://www.themoviedb.org/movie/1424261</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1424261|2027-01-01|cinema</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] You Won’t Feel a Thing</title>
+      <link>https://www.themoviedb.org/movie/1583556</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1583556|2027-01-01|digital</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -316,6 +337,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · ITVX · 1/1] Emmerdale Season 56</title>
+      <link>https://www.tvmaze.com/shows/2548/emmerdale</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/2548/emmerdale|2027-01-01|ITVX</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · TV 2 Play · 1/1] Hver gang vi møtes Season 17</title>
       <link>https://www.tvmaze.com/shows/11502/hver-gang-vi-motes</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/11502/hver-gang-vi-motes|2027-01-01|TV 2 Play</guid>
@@ -344,9 +372,23 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · NRK TV · 1/1] Mesternes Mester Season 18</title>
+      <link>https://www.tvmaze.com/shows/11476/mesternes-mester</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/11476/mesternes-mester|2027-01-01|NRK TV</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · NBC.com · 1/1] NBC News Daily Season 2027</title>
       <link>https://www.tvmaze.com/shows/73192/nbc-news-daily</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/73192/nbc-news-daily|2027-01-01|NBC.com</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · TV2 Play · 1/1] Spillet Season 3</title>
+      <link>https://www.tvmaze.com/shows/89493/spillet</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/89493/spillet|2027-01-01|TV2 Play</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -403,6 +445,13 @@
       <title>&gt;&gt; [Movie · cinema · 2/1] Cut to Red</title>
       <link>https://www.themoviedb.org/movie/1856046</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1856046|2027-01-02|cinema</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 2/1] Dire Duplicity</title>
+      <link>https://www.themoviedb.org/movie/1410939</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1410939|2027-01-02|cinema</guid>
       <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -564,13 +613,6 @@
       <title>&gt;&gt; [TV series · CBS · 4/1] The Young and the Restless Season 2027</title>
       <link>https://www.tvmaze.com/shows/4344/the-young-and-the-restless</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/4344/the-young-and-the-restless|2027-01-04|CBS</guid>
-      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Peacock · 4/1] Today 3rd Hour Season 2027</title>
-      <link>https://www.tvmaze.com/shows/72466/today-3rd-hour</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/72466/today-3rd-hour|2027-01-04|Peacock</guid>
       <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -764,6 +806,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Netflix · 6/1] Enfim Sós Season 1</title>
+      <link>https://www.tvmaze.com/shows/96879/enfim-sos</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96879/enfim-sos|2027-01-06|Netflix</guid>
+      <pubDate>Wed, 06 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · TV 2 Play · 6/1] Hotel Lauritz Season 1</title>
       <link>https://www.tvmaze.com/shows/96433/hotel-lauritz</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/96433/hotel-lauritz|2027-01-06|TV 2 Play</guid>
@@ -781,6 +830,13 @@
       <title>&gt;&gt; [TV series · Disney+ · 6/1] Portraits of Delusion Season 1</title>
       <link>https://www.tvmaze.com/shows/88361/portraits-of-delusion</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/88361/portraits-of-delusion|2027-01-06|Disney+</guid>
+      <pubDate>Wed, 06 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 6/1] Pushpak Vimaan Season 1</title>
+      <link>https://www.tvmaze.com/shows/96871/pushpak-vimaan</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96871/pushpak-vimaan|2027-01-06|Netflix</guid>
       <pubDate>Wed, 06 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
