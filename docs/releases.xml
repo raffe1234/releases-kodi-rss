@@ -5,127 +5,8 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:16:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:33:16 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 31/12] 3xHelô</title>
-      <link>https://www.themoviedb.org/movie/1443069</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1443069|2026-12-31|cinema</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 31/12] Artificial Sex</title>
-      <link>https://www.themoviedb.org/movie/1890117</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1890117|2026-12-31|digital</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 31/12] Bone Singer</title>
-      <link>https://www.themoviedb.org/movie/1753579</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1753579|2026-12-31|digital</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 31/12] Deathsman</title>
-      <link>https://www.themoviedb.org/movie/1612283</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1612283|2026-12-31|digital</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · disc · 31/12] DÈMONI 4: SEPRICOTO!</title>
-      <link>https://www.themoviedb.org/movie/1893896</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1893896|2026-12-31|disc</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 31/12] Hasan vs Ronny</title>
-      <link>https://www.themoviedb.org/movie/1893765</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1893765|2026-12-31|digital</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 31/12] Limerence</title>
-      <link>https://www.themoviedb.org/movie/1702398</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1702398|2026-12-31|cinema</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 31/12] New Times</title>
-      <link>https://www.themoviedb.org/movie/1723238</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1723238|2026-12-31|digital</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 31/12] The Glass Conservatory</title>
-      <link>https://www.themoviedb.org/movie/1892341</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1892341|2026-12-31|cinema</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · cinema · 31/12] The Selling Stage</title>
-      <link>https://www.themoviedb.org/movie/1673392</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1673392|2026-12-31|cinema</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [Movie · digital · 31/12] Wings</title>
-      <link>https://www.themoviedb.org/movie/1652994</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1652994|2026-12-31|digital</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Great American Pure Flix · 31/12] Abilene Season 1</title>
-      <link>https://www.tvmaze.com/shows/96757/abilene</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96757/abilene|2026-12-31|Great American Pure Flix</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · ABC · 31/12] Dick Clark's New Year's Rockin' Eve with Ryan Seacrest Season 2026</title>
-      <link>https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest|2026-12-31|ABC</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · iQIYI · 31/12] Stray into the Emperor's Heart Season 1</title>
-      <link>https://www.tvmaze.com/shows/96742/stray-into-the-emperors-heart</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/96742/stray-into-the-emperors-heart|2026-12-31|iQIYI</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Paramount+ · 31/12] The Day Season 1</title>
-      <link>https://www.tvmaze.com/shows/91281/the-day</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/91281/the-day|2026-12-31|Paramount+</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · Youku · 31/12] We Live in Nanjing Season 1</title>
-      <link>https://www.tvmaze.com/shows/78074/we-live-in-nanjing</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/78074/we-live-in-nanjing|2026-12-31|Youku</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
-    <item>
-      <title>&gt;&gt; [TV series · VK Видео · 31/12] Большое шоу Season 22</title>
-      <link>https://www.tvmaze.com/shows/69668/bolsoe-sou</link>
-      <guid isPermaLink="false">https://www.tvmaze.com/shows/69668/bolsoe-sou|2026-12-31|VK Видео</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-      <description>Source: TVmaze</description>
-    </item>
     <item>
       <title>&gt;&gt; [Movie · cinema · 1/1] ACT III</title>
       <link>https://www.themoviedb.org/movie/1892517</link>
@@ -169,9 +50,23 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] Everything Is Not OK</title>
+      <link>https://www.themoviedb.org/movie/1807218</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1807218|2027-01-01|digital</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 1/1] Gumby Awaketh</title>
       <link>https://www.themoviedb.org/movie/1825186</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1825186|2027-01-01|digital</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 1/1] H.P. Lovecraft's Tales of the Cthulhu Mythos</title>
+      <link>https://www.themoviedb.org/movie/1881344</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1881344|2027-01-01|digital</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -281,13 +176,6 @@
       <description>Source: TMDB</description>
     </item>
     <item>
-      <title>&gt;&gt; [Movie · digital · 1/1] TEENAGE YEARS</title>
-      <link>https://www.themoviedb.org/movie/1796599</link>
-      <guid isPermaLink="false">https://www.themoviedb.org/movie/1796599|2027-01-01|digital</guid>
-      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-      <description>Source: TMDB</description>
-    </item>
-    <item>
       <title>&gt;&gt; [Movie · digital · 1/1] Thank you, Mom</title>
       <link>https://www.themoviedb.org/movie/1892655</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1892655|2027-01-01|digital</guid>
@@ -342,6 +230,34 @@
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1424261|2027-01-01|cinema</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC News Live · 1/1] ABC News Live First Season 2027</title>
+      <link>https://www.tvmaze.com/shows/76216/abc-news-live-first</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76216/abc-news-live-first|2027-01-01|ABC News Live</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC News Live · 1/1] ABC News Live Reports Season 2027</title>
+      <link>https://www.tvmaze.com/shows/76220/abc-news-live-reports</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76220/abc-news-live-reports|2027-01-01|ABC News Live</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC News Live · 1/1] ABC News Live Season 2027</title>
+      <link>https://www.tvmaze.com/shows/76217/abc-news-live</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76217/abc-news-live|2027-01-01|ABC News Live</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC News Live · 1/1] ABC Prime with Linsey Davis Season 2027</title>
+      <link>https://www.tvmaze.com/shows/76215/abc-prime-with-linsey-davis</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76215/abc-prime-with-linsey-davis|2027-01-01|ABC News Live</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
     </item>
     <item>
       <title>&gt;&gt; [TV series · Tencent QQ · 1/1] Against the Sky Supreme Season 2027</title>
@@ -421,6 +337,13 @@
       <description>Source: TVmaze</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · Netflix · 1/1] Matsuko Unfiltered Season 1</title>
+      <link>https://www.tvmaze.com/shows/96853/matsuko-unfiltered</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/96853/matsuko-unfiltered|2027-01-01|Netflix</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · NBC.com · 1/1] NBC News Daily Season 2027</title>
       <link>https://www.tvmaze.com/shows/73192/nbc-news-daily</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/73192/nbc-news-daily|2027-01-01|NBC.com</guid>
@@ -438,6 +361,13 @@
       <title>&gt;&gt; [TV series · Netflix · 1/1] The Twin Season 1</title>
       <link>https://www.tvmaze.com/shows/75360/the-twin</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/75360/the-twin|2027-01-01|Netflix</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Peacock · 1/1] Today 3rd Hour Season 2027</title>
+      <link>https://www.tvmaze.com/shows/72466/today-3rd-hour</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/72466/today-3rd-hour|2027-01-01|Peacock</guid>
       <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -561,6 +491,20 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [TV series · RTL+ · 4/1] Alles was zählt Season 2027</title>
+      <link>https://www.tvmaze.com/shows/5633/alles-was-zahlt</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/5633/alles-was-zahlt|2027-01-04|RTL+</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · CNN International · 4/1] Amanpour Season 2027</title>
+      <link>https://www.tvmaze.com/shows/76479/amanpour</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/76479/amanpour|2027-01-04|CNN International</guid>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
       <title>&gt;&gt; [TV series · BBC iPlayer · 4/1] Lost and Found in the Lakes Season 3</title>
       <link>https://www.tvmaze.com/shows/72408/lost-and-found-in-the-lakes</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/72408/lost-and-found-in-the-lakes|2027-01-04|BBC iPlayer</guid>
@@ -680,6 +624,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Little Pet</title>
+      <link>https://www.themoviedb.org/movie/1528737</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1528737|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 5/1] NJPW New Year Dash !! 2027</title>
       <link>https://www.themoviedb.org/movie/1862257</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1862257|2027-01-05|digital</guid>
@@ -697,6 +648,13 @@
       <title>&gt;&gt; [Movie · digital · 5/1] Preppy Murder</title>
       <link>https://www.themoviedb.org/movie/1882777</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1882777|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Swipe Right</title>
+      <link>https://www.themoviedb.org/movie/1889239</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1889239|2027-01-05|digital</guid>
       <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -852,6 +810,104 @@
       <link>https://www.tvmaze.com/shows/82403/wwe-evolve</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/82403/wwe-evolve|2027-01-06|Tubi</guid>
       <pubDate>Wed, 06 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/1] Azrael</title>
+      <link>https://www.themoviedb.org/movie/1875851</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1875851|2027-01-07|digital</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/1] Gone Part Three</title>
+      <link>https://www.themoviedb.org/movie/1680032</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1680032|2027-01-07|digital</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/1] Manic Desire</title>
+      <link>https://www.themoviedb.org/movie/1873883</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1873883|2027-01-07|digital</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/1] Phoenix</title>
+      <link>https://www.themoviedb.org/movie/1876888</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1876888|2027-01-07|digital</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 7/1] Switches</title>
+      <link>https://www.themoviedb.org/movie/1754663</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1754663|2027-01-07|digital</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · cinema · 7/1] Trüebadour</title>
+      <link>https://www.themoviedb.org/movie/1288248</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1288248|2027-01-07|cinema</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · iQIYI · 7/1] Alchemy Supreme Season 4</title>
+      <link>https://www.tvmaze.com/shows/73611/alchemy-supreme</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/73611/alchemy-supreme|2027-01-07|iQIYI</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · BBC iPlayer · 7/1] Am I Being Unreasonable? Season 3</title>
+      <link>https://www.tvmaze.com/shows/60409/am-i-being-unreasonable</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/60409/am-i-being-unreasonable|2027-01-07|BBC iPlayer</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Paramount+ · 7/1] Canada Shore Season 2</title>
+      <link>https://www.tvmaze.com/shows/83948/canada-shore</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/83948/canada-shore|2027-01-07|Paramount+</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · ABC iview · 7/1] Grand Designs Australia Season 13</title>
+      <link>https://www.tvmaze.com/shows/3471/grand-designs-australia</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/3471/grand-designs-australia|2027-01-07|ABC iview</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · TV 2 Play · 7/1] Kokkeskolen med Truls og Hellstrøm Season 4</title>
+      <link>https://www.tvmaze.com/shows/69354/kokkeskolen-med-truls-og-hellstrom</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/69354/kokkeskolen-med-truls-og-hellstrom|2027-01-07|TV 2 Play</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Netflix · 7/1] Poser Season 1</title>
+      <link>https://www.tvmaze.com/shows/89705/poser</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/89705/poser|2027-01-07|Netflix</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · HBO Max · 7/1] The Pitt Season 3</title>
+      <link>https://www.tvmaze.com/shows/75632/the-pitt</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/75632/the-pitt|2027-01-07|HBO Max</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · Tencent QQ · 7/1] Wanmei Shijie Season 2027</title>
+      <link>https://www.tvmaze.com/shows/54894/wanmei-shijie</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/54894/wanmei-shijie|2027-01-07|Tencent QQ</guid>
+      <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
   </channel>
