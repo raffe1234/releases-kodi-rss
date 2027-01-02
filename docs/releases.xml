@@ -5,7 +5,7 @@
     <link>https://raffe1234.github.io/releases-kodi-rss/</link>
     <description>Upcoming US movie releases (TMDB) and TV season premieres (TVmaze).</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:42:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:28:27 +0000</lastBuildDate>
     <generator>KodiReleaseRSS</generator>
     <item>
       <title>&gt;&gt; [Movie · cinema · 2/1] Cut to Red</title>
@@ -22,9 +22,23 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 2/1] Nothing. Is Ok</title>
+      <link>https://www.themoviedb.org/movie/1893921</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1893921|2027-01-02|digital</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 2/1] PWJ New Year New Enemies</title>
       <link>https://www.themoviedb.org/movie/1866743</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1866743|2027-01-02|digital</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 2/1] Thank you, Mom</title>
+      <link>https://www.themoviedb.org/movie/1892655</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1892655|2027-01-02|digital</guid>
       <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -46,6 +60,20 @@
       <title>&gt;&gt; [TV series · YouTube · 2/1] SolarBalls Season 2027</title>
       <link>https://www.tvmaze.com/shows/77713/solarballs</link>
       <guid isPermaLink="false">https://www.tvmaze.com/shows/77713/solarballs|2027-01-02|YouTube</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · YouTube · 2/1] WWE Lucha Libre AAA Season 2</title>
+      <link>https://www.tvmaze.com/shows/89983/wwe-lucha-libre-aaa</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/89983/wwe-lucha-libre-aaa|2027-01-02|YouTube</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [TV series · VK Видео · 2/1] Лига танца Season 3</title>
+      <link>https://www.tvmaze.com/shows/80132/liga-tanca</link>
+      <guid isPermaLink="false">https://www.tvmaze.com/shows/80132/liga-tanca|2027-01-02|VK Видео</guid>
       <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
     </item>
@@ -211,6 +239,13 @@
       <description>Source: TMDB</description>
     </item>
     <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Blackflag</title>
+      <link>https://www.themoviedb.org/movie/1670545</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1670545|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
       <title>&gt;&gt; [Movie · digital · 5/1] Death Border</title>
       <link>https://www.themoviedb.org/movie/1857573</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1857573|2027-01-05|digital</guid>
@@ -256,6 +291,13 @@
       <title>&gt;&gt; [Movie · digital · 5/1] Preppy Murder</title>
       <link>https://www.themoviedb.org/movie/1882777</link>
       <guid isPermaLink="false">https://www.themoviedb.org/movie/1882777|2027-01-05|digital</guid>
+      <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 5/1] Saving Bella</title>
+      <link>https://www.themoviedb.org/movie/1476989</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1476989|2027-01-05|digital</guid>
       <pubDate>Tue, 05 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TMDB</description>
     </item>
@@ -531,6 +573,13 @@
       <guid isPermaLink="false">https://www.tvmaze.com/shows/54894/wanmei-shijie|2027-01-07|Tencent QQ</guid>
       <pubDate>Thu, 07 Jan 2027 12:00:00 +0100</pubDate>
       <description>Source: TVmaze</description>
+    </item>
+    <item>
+      <title>&gt;&gt; [Movie · digital · 8/1] An American Atonement</title>
+      <link>https://www.themoviedb.org/movie/1895505</link>
+      <guid isPermaLink="false">https://www.themoviedb.org/movie/1895505|2027-01-08|digital</guid>
+      <pubDate>Fri, 08 Jan 2027 12:00:00 +0100</pubDate>
+      <description>Source: TMDB</description>
     </item>
     <item>
       <title>&gt;&gt; [Movie · digital · 8/1] Barbara Forever</title>
